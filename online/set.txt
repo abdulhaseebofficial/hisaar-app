@@ -1,0 +1,1154 @@
+HISAAR 1
+3045022100975cc890df65b6cfa691cb1111eb9fbcf016b89cb287d371b3741230465404ce02202ff117c11d8f4be20fa484ad33c0456829d06ef1019b78aa9a1ca90665412ce0
+v	1
+for	419	419
+file	stories.tsv	507
+# T id urdu english cover group | S scene: urdu english | V surah:ayah urdu roman (Fateh Muhammad Jalandhari, as the recording reads it) | D recording arabic urdu english source source
+T	adam	حضرت آدم علیہ السلام	Adam, peace be upon him	3	prophet
+S	زمین میں نائب	A successor on earth
+V	2:30	اور (وہ وقت یاد کرنے کے قابل ہے) جب تمہارے پروردگار نے فرشتوں سے فرمایا کہ میں زمین میں (اپنا) نائب بنانے والا ہوں۔ انہوں نے کہا۔ کیا تُو اس میں ایسے شخص کو نائب بنانا چاہتا ہے جو خرابیاں کرے اور کشت وخون کرتا پھرے اور ہم تیری تعریف کے ساتھ تسبیح وتقدیس کرتے رہتے ہیں۔ (خدا نے) فرمایا میں وہ باتیں جانتا ہوں جو تم نہیں جانتے	Aur (woh waqt yaad karne ke qabil hai) jab tumhare parwardigar ne farishton se farmaya ke main zameen mein (apna) naib banane wala hoon. Unhon ne kaha. Kya tu us mein aise shakhs ko naib banana chahta hai jo kharabiyan kare aur kusht o khoon karta phire aur hum teri tareef ke sath tasbeeh o taqdees karte rehte hain. (Khuda ne) farmaya main woh baatein janta hoon jo tum nahin jante
+S	سب چیزوں کے نام	The names of all things
+V	2:31	اور اس نے آدم کو سب (چیزوں کے) نام سکھائے پھر ان کو فرشتوں کے سامنے کیا اور فرمایا کہ اگر تم سچے ہو تو مجھے ان کے نام بتاؤ	Aur us ne Aadam ko sab (cheezon ke) naam sikhaye phir un ko farishton ke samne kiya aur farmaya ke agar tum sache ho to mujhe un ke naam batao
+S	جنت میں گھر	A home in Paradise
+V	2:35	اور ہم نے کہا کہ اے آدم تم اور تمہاری بیوی بہشت میں رہو اور جہاں سے چاہو بے روک ٹوک کھاؤ (پیو) لیکن اس درخت کے پاس نہ جانا نہیں تو ظالموں میں (داخل) ہو جاؤ گے	Aur hum ne kaha ke aye Aadam tum aur tumhari biwi bahisht mein raho aur jahan se chaho be rok tok khao (piyo) lekin is darakht ke paas na jana nahin to zalimon mein (dakhil) ho jao ge
+S	شیطان کا دھوکا	The deceit of Satan
+V	7:20	تو شیطان دونوں کو بہکانے لگا تاکہ ان کی ستر کی چیزیں جو ان سے پوشیدہ تھیں کھول دے اور کہنے لگا کہ تم کو تمہارے پروردگار نے اس درخت سے صرف اس لیے منع کیا ہے کہ تم فرشتے نہ بن جاؤ یا ہمیشہ جیتے نہ رہو	To Shaitan dono ko behkane laga taake un ki satar ki cheezein jo un se posheeda thin khol de aur kehne laga ke tum ko tumhare parwardigar ne is darakht se sirf is liye mana kiya hai ke tum farishte na ban jao ya hamesha jeete na raho
+S	توبہ کی دعا	The dua of repentance
+V	7:23	دونوں عرض کرنے لگے کہ پروردگار ہم نے اپنی جانوں پر ظلم کیا اور اگر تو ہمیں نہیں بخشے گا اور ہم پر رحم نہیں کرے گا تو ہم تباہ ہو جائیں گے	Dono arz karne lage ke parwardigar hum ne apni janon par zulm kiya aur agar tu hamein nahin bakhshe ga aur hum par reham nahin kare ga to hum tabah ho jayein ge
+S	اللہ نے معاف کر دیا	Allah forgave him
+V	2:37	پھر آدم نے اپنے پروردگار سے کچھ کلمات سیکھے (اور معافی مانگی) تو اس نے ان کا قصور معاف کر دیا بےشک وہ معاف کرنے والا (اور) صاحبِ رحم ہے	Phir Aadam ne apne parwardigar se kuch kalimat seekhe (aur maafi mangi) to us ne un ka qasoor maaf kar diya beshak woh maaf karne wala (aur) sahib-e-reham hai
+S	ہدایت کا وعدہ	The promise of guidance
+V	2:38	ہم نے فرمایا کہ تم سب یہاں سے اتر جاؤ جب تمہارے پاس میری طرف سے ہدایت پہنچے تو (اس کی پیروی کرنا کہ) جنہوں نے میری ہدایت کی پیروی کی ان کو نہ کچھ خوف ہوگا اور نہ وہ غمناک ہوں گے	Hum ne farmaya ke tum sab yahan se utar jao jab tumhare paas meri taraf se hidayat pahunche to (us ki pairwi karna ke) jinhon ne meri hidayat ki pairwi ki un ko na kuch khauf hoga aur na woh ghamnak hon ge
+T	idris	حضرت ادریس، الیسع اور ذوالکفل علیہم السلام	Idris, Al-Yasa and Dhul-Kifl, peace be upon them	2	prophet
+S	نہایت سچے نبی	A man of truth and a prophet
+V	19:56	اور کتاب میں ادریس کا بھی ذکر کرو۔ وہ بھی نہایت سچے نبی تھے	Aur kitab mein Idrees ka bhi zikr karo. Woh bhi nihayat sache nabi thay
+S	بلند مقام	A high place
+V	19:57	اور ہم نے ان کو اونچی جگہ اُٹھا لیا تھا	Aur hum ne un ko oonchi jagah utha liya tha
+S	صبر کرنے والے	They were patient
+V	21:85	اور اسمٰعیل اور ادریس اور ذوالکفل (کو بھی یاد کرو) یہ سب صبر کرنے والے تھے	Aur Ismail aur Idrees aur Zul-Kifl (ko bhi yaad karo) yeh sab sabr karne wale thay
+S	اللہ کی رحمت میں	In the mercy of Allah
+V	21:86	اور ہم نے ان کو اپنی رحمت میں داخل کیا۔ بلاشبہ وہ نیکوکار تھے	Aur hum ne un ko apni rehmat mein dakhil kiya. Bila shubah woh nekokar thay
+S	نیک لوگوں میں سے	Among the best of people
+V	38:48	اور اسمٰعیل اور الیسع اور ذوالکفل کو یاد کرو۔ وہ سب نیک لوگوں میں سے تھے	Aur Ismail aur Al-Yasa aur Zul-Kifl ko yaad karo. Woh sab nek logon mein se thay
+T	nuh	حضرت نوح علیہ السلام	Nuh, peace be upon him	4	prophet
+S	اپنی قوم کی طرف	Sent to his people
+V	11:25	اور ہم نے نوح کو ان کی قوم کی طرف بھیجا (تو انہوں نے ان سے کہا) کہ میں تم کو کھول کھول کر ڈر سنانے اور پیغام پہنچانے آیا ہوں	Aur hum ne Nooh ko un ki qaum ki taraf bheja (to unhon ne un se kaha) ke main tum ko khol khol kar dar sunane aur paigham pahunchane aaya hoon
+V	11:26	کہ خدا کے سوا کسی کی عبادت نہ کرو۔ مجھے تمہاری نسبت عذاب الیم کا خوف ہے	Ke Khuda ke siwa kisi ki ibadat na karo. Mujhe tumhari nisbat azab-e-aleem ka khauf hai
+S	رات دن کی پکار	Calling them night and day
+V	71:5	جب لوگوں نے نہ مانا تو (نوحؑ نے) خدا سے عرض کی کہ پروردگار میں اپنی قوم کو رات دن بلاتا رہا	Jab logon ne na maana to (Nooh ne) Khuda se arz ki ke parwardigar main apni qaum ko raat din bulata raha
+V	71:6	لیکن میرے بلانے سے وہ اور زیادہ گریز کرتے رہے	Lekin mere bulane se woh aur zyada gurez karte rahe
+S	کشتی بنانے کا حکم	The command to build the ark
+V	11:37	اور ایک کشتی ہمارے حکم سے ہمارے روبرو بناؤ۔ اور جو لوگ ظالم ہیں ان کے بارے میں ہم سے کچھ نہ کہنا کیونکہ وہ ضرور غرق کردیئے جائیں گے	Aur aik kashti hamare hukm se hamare rubaru banao. Aur jo log zalim hain un ke bare mein hum se kuch na kehna kyunke woh zaroor gharq kar diye jayein ge
+S	قوم کا مذاق	The people mock him
+V	11:38	تو نوح نے کشتی بنانی شروع کردی۔ اور جب ان کی قوم کے سردار ان کے پاس سے گزرتے تو ان سے تمسخر کرتے۔ وہ کہتے کہ اگر تم ہم سے تمسخر کرتے ہو تو جس طرح تم ہم سے تمسخر کرتے ہو اس طرح (ایک وقت) ہم بھی تم سے تمسخر کریں گے	To Nooh ne kashti banani shuru kar di. Aur jab un ki qaum ke sardar un ke paas se guzarte to un se tamaskhur karte. Woh kehte ke agar tum hum se tamaskhur karte ho to jis tarah tum hum se tamaskhur karte ho us tarah (aik waqt) hum bhi tum se tamaskhur karein ge
+S	اللہ کے نام سے سوار	They board in the name of Allah
+V	11:41	(نوح نے) کہا کہ خدا کا نام لے کر (کہ اسی کے ہاتھ میں اس کا) چلنا اور ٹھہرنا (ہے) اس میں سوار ہوجاؤ۔ بےشک میرا پروردگار بخشنے والا مہربان ہے	(Nooh ne) kaha ke Khuda ka naam le kar (ke usi ke haath mein us ka) chalna aur theharna (hai) us mein sawar ho jao. Beshak mera parwardigar bakhshne wala meharban hai
+S	آسمان اور زمین کا پانی	Water from the sky and the earth
+V	54:11	پس ہم نے زور کے مینہ سے آسمان کے دہانے کھول دیئے	Pas hum ne zor ke meenh se aasman ke dahane khol diye
+V	54:12	اور زمین میں چشمے جاری کردیئے تو پانی ایک کام کے لئے جو مقدر ہوچکا تھا جمع ہوگیا	Aur zameen mein chashme jari kar diye to paani aik kaam ke liye jo muqaddar ho chuka tha jama ho gaya
+S	پہاڑ جیسی لہریں	Waves like mountains
+V	11:42	اور وہ ان کو لے کر (طوفان کی) لہروں میں چلنے لگی۔ (لہریں کیا تھیں) گویا پہاڑ (تھے) اس وقت نوح نے اپنے بیٹے کو کہ جو (کشتی سے) الگ تھا، پکارا کہ بیٹا ہمارے ساتھ سوار ہوجا اور کافروں میں شامل نہ ہو	Aur woh un ko le kar (toofan ki) lehron mein chalne lagi. (Lehrein kya thin) goya pahar (thay) us waqt Nooh ne apne bete ko ke jo (kashti se) alag tha, pukara ke beta hamare sath sawar ho ja aur kafiron mein shamil na ho
+S	کشتی جودی پر ٹھہری	The ark rests on Al-Judi
+V	11:44	اور حکم دیا گیا کہ اے زمین اپنا پانی نگل جا اور اے آسمان تھم جا۔ تو پانی خشک ہوگیا اور کام تمام کردیا گیا اور کشتی کوہ جودی پر جا ٹھہری۔ اور کہہ دیا گیا کہ بےانصاف لوگوں پر لعنت	Aur hukm diya gaya ke aye zameen apna paani nigal ja aur aye aasman tham ja. To paani khushk ho gaya aur kaam tamam kar diya gaya aur kashti koh-e-Joodi par ja thehri. Aur keh diya gaya ke be-insaf logon par laanat
+S	سب کے لیے نشانی	A sign for all people
+V	29:15	پھر ہم نے نوحؑ کو اور کشتی والوں کو نجات دی اور کشتی کو اہل عالم کے لئے نشانی بنا دیا	Phir hum ne Nooh ko aur kashti walon ko nijaat di aur kashti ko ahl-e-aalam ke liye nishani bana diya
+T	hud	حضرت ہود علیہ السلام	Hud, peace be upon him	2	prophet
+S	قوم عاد کی طرف	Sent to the people of Aad
+V	11:50	اور ہم نے عاد کی طرف ان کے بھائی ہود (کو بھیجا) انہوں نے کہا کہ میری قوم! خدا ہی کی عبادت کرو، اس کے سوا تمہارا کوئی معبود نہیں۔ تم (شرک کرکے خدا پر) محض بہتان باندھتے ہو	Aur hum ne Aad ki taraf un ke bhai Hood (ko bheja) unhon ne kaha ke meri qaum! Khuda hi ki ibadat karo, us ke siwa tumhara koi mabood nahin. Tum (shirk kar ke Khuda par) mehz bohtan bandhte ho
+S	اونچی عمارتیں	Their tall buildings
+V	26:128	بھلا تم ہر اونچی جگہ پر نشان تعمیر کرتے ہو	Bhala tum har oonchi jagah par nishan tameer karte ho
+V	26:129	اور محل بناتے ہو شاید تم ہمیشہ رہو گے	Aur mahal banate ho shayad tum hamesha raho ge
+V	26:130	اور جب (کسی کو) پکڑتے ہو تو ظالمانہ پکڑتے ہو	Aur jab (kisi ko) pakarte ho to zalimana pakarte ho
+S	بادل یا عذاب	A cloud, or a punishment
+V	46:24	پھر جب انہوں نے اس (عذاب کو) دیکھا کہ بادل (کی صورت میں) ان کے میدانوں کی طرف آرہا ہے تو کہنے لگے یہ تو بادل ہے جو ہم پر برس کر رہے گا۔ (نہیں) بلکہ (یہ) وہ چیز ہے جس کے لئے تم جلدی کرتے تھے یعنی آندھی جس میں درد دینے والا عذاب بھرا ہوا ہے	Phir jab unhon ne us (azab ko) dekha ke badal (ki soorat mein) un ke maidanon ki taraf aa raha hai to kehne lage yeh to badal hai jo hum par baras kar rahe ga. (Nahin) balke (yeh) woh cheez hai jis ke liye tum jaldi karte thay yaani aandhi jis mein dard dene wala azab bhara hua hai
+S	سات رات اور آٹھ دن	Seven nights and eight days
+V	69:6	رہے عاد تو ان کا نہایت تیز آندھی سے ستیاناس کردیا گیا	Rahe Aad to un ka nihayat tez aandhi se satyanas kar diya gaya
+V	69:7	خدا نے اس کو سات رات اور آٹھ دن لگاتار ان پر چلائے رکھا تو (اے مخاطب) تو لوگوں کو اس میں (اس طرح) ڈھئے (اور مرے) پڑے دیکھے جیسے کھجوروں کے کھوکھلے تنے	Khuda ne us ko saat raat aur aath din lagataar un par chalaye rakha to (aye mukhatab) to logon ko us mein (us tarah) dhaye (aur mare) pare dekhe jaise khajooron ke khokhle tane
+S	ایمان والے بچ گئے	The believers are saved
+V	11:58	اور جب ہمارا حکم عذاب آپہنچا تو ہم نے ہود کو اور جو لوگ ان کے ساتھ ایمان لائے تھے ان کو اپنی مہربانی سے بچا لیا۔ اور ان کو عذاب شدید سے نجات دی	Aur jab hamara hukm-e-azab aa pahuncha to hum ne Hood ko aur jo log un ke sath iman laye thay un ko apni meharbani se bacha liya. Aur un ko azab-e-shadeed se nijaat di
+T	salih	حضرت صالح علیہ السلام	Salih, peace be upon him	2	prophet
+S	قوم ثمود کی طرف	Sent to the people of Thamud
+V	11:61	اور ثمود کی طرف ان کے بھائی صالح کو (بھیجا) تو انہوں نے کہا کہ قوم! خدا ہی کی عبادت کرو اس کے سوا تمہارا کوئی معبود نہیں۔ اسی نے تم کو زمین سے پیدا کیا اور اس میں آباد کیا تو اس سے مغفرت مانگو اور اس کے آگے توبہ کرو۔ بےشک میرا پروردگار نزدیک (بھی ہے اور دعا کا) قبول کرنے والا (بھی) ہے	Aur Samood ki taraf un ke bhai Saleh ko (bheja) to unhon ne kaha ke qaum! Khuda hi ki ibadat karo us ke siwa tumhara koi mabood nahin. Usi ne tum ko zameen se paida kiya aur us mein aabad kiya to us se maghfirat maango aur us ke aage tauba karo. Beshak mera parwardigar nazdeek (bhi hai aur dua ka) qabool karne wala (bhi) hai
+S	پہاڑوں میں گھر	Houses in the mountains
+V	26:149	اور تکلف سے پہاڑوں میں تراش خراش کر گھر بناتے ہو	Aur takalluf se paharon mein tarash kharash kar ghar banate ho
+S	اللہ کی اونٹنی	The she-camel of Allah
+V	11:64	اور یہ بھی کہا کہ اے قوم! یہ خدا کی اونٹنی تمہارے لیے ایک نشانی (یعنی معجزہ) ہے تو اس کو چھوڑ دو کہ خدا کی زمین میں (جہاں چاہے) چرے اور اس کو کسی طرح کی تکلیف نہ دینا ورنہ تمہیں جلد عذاب آپکڑے گا	Aur yeh bhi kaha ke aye qaum! Yeh Khuda ki oontni tumhare liye aik nishani (yaani mojza) hai to us ko chhor do ke Khuda ki zameen mein (jahan chahe) chare aur us ko kisi tarah ki takleef na dena warna tumhein jald azab aa pakre ga
+S	اونٹنی کو مار ڈالا	They killed the she-camel
+V	26:157	تو انہوں نے اس کی کونچیں کاٹ ڈالیں پھر نادم ہوئے	To unhon ne us ki koonchein kaat dalein phir nadim hue
+S	چنگھاڑ	The blast
+V	11:67	اور جن لوگوں نے ظلم کیا تھا ان کو چنگھاڑ (کی صورت میں عذاب) نے آپکڑا تو وہ اپنے گھروں میں اوندھے پڑے رہ گئے	Aur jin logon ne zulm kiya tha un ko chinghar (ki soorat mein azab) ne aa pakra to woh apne gharon mein aundhe pare reh gaye
+S	رسوائی سے بچاؤ	Saved from disgrace
+V	11:66	جب ہمارا حکم آگیا تو ہم نے صالح کو اور جو لوگ ان کے ساتھ ایمان لائے تھے ان کو اپنی مہربانی سے بچالیا۔ اور اس دن کی رسوائی سے (محفوظ رکھا)۔ بےشک تمہارا پروردگار طاقتور اور زبردست ہے	Jab hamara hukm aa gaya to hum ne Saleh ko aur jo log un ke sath iman laye thay un ko apni meharbani se bacha liya. Aur us din ki ruswai se (Mehfooz rakha). Beshak tumhara parwardigar taqatwar aur zabardast hai
+T	ibrahim	حضرت ابراہیم علیہ السلام	Ibrahim, peace be upon him	4	prophet
+S	آسمانوں کے خالق کی طرف	Turning to the Maker of the heavens
+V	6:79	میں نے سب سے یکسو ہو کر اپنے تئیں اسی ذات کی طرف متوجہ کیا جس نے آسمانوں اور زمین کو پیدا کیا ہے اور میں مشرکوں میں سے نہیں ہوں	Main ne sab se yaksoo ho kar apne taeen usi zaat ki taraf mutawajja kiya jis ne aasmanon aur zameen ko paida kiya hai aur main mushrikon mein se nahin hoon
+S	بت ٹوٹ گئے	The idols are broken
+V	21:58	پھر ان کو توڑ کر ریزہ ریزہ کردیا مگر ایک بڑے (بت) کو (نہ توڑا) تاکہ وہ اس کی طرف رجوع کریں	Phir un ko tor kar reza reza kar diya magar aik bare (but) ko (na tora) taake woh us ki taraf ruju karein
+S	آگ میں ڈالنے کا فیصلہ	They decide to burn him
+V	21:68	(تب وہ) کہنے لگے کہ اگر تمہیں (اس سے اپنے معبود کا انتقام لینا اور) کچھ کرنا ہے تو اس کو جلا دو اور اپنے معبودوں کی مدد کرو	(Tab woh) kehne lage ke agar tumhein (us se apne mabood ka intiqam lena aur) kuch karna hai to us ko jala do aur apne maboodon ki madad karo
+S	اے آگ، ٹھنڈی ہو جا	O fire, be cool
+V	21:69	ہم نے حکم دیا اے آگ سرد ہوجا اور ابراہیم پر (موجب) سلامتی (بن جا)	Hum ne hukm diya aye aag sard ho ja aur Ibrahim par (moojib) salamati (ban ja)
+S	اللہ نے چال الٹ دی	Allah turned their plan around
+V	21:70	اور ان لوگوں نے برا تو ان کا چاہا تھا مگر ہم نے ان ہی کو نقصان میں ڈال دیا	Aur un logon ne bura to un ka chaha tha magar hum ne un hi ko nuqsan mein daal diya
+T	lut	حضرت لوط علیہ السلام	Lut, peace be upon him	3	prophet
+S	امانت دار پیغمبر	A trustworthy messenger
+V	26:161	جب ان سے ان کے بھائی لوط نے کہا کہ تم کیوں نہیں ڈرتے؟	Jab un se un ke bhai Loot ne kaha ke tum kyun nahin darte?
+V	26:162	میں تو تمہارا امانت دار پیغمبر ہوں	Main to tumhara amanat daar paighambar hoon
+V	26:163	تو خدا سے ڈرو اور میرا کہا مانو	To Khuda se daro aur mera kaha mano
+S	قوم نے جھٹلایا	His people deny him
+V	54:33	لوط کی قوم نے بھی ڈر سنانے والوں کو جھٹلایا تھا	Loot ki qaum ne bhi dar sunane walon ko jhutlaya tha
+S	رات کو نکل جاؤ	Leave in the night
+V	11:81	فرشتوں نے کہا کہ لوط ہم تمہارے پروردگار کے فرشتے ہیں۔ یہ لوگ ہرگز تم تک نہیں پہنچ سکیں گے تو کچھ رات رہے سے اپنے گھر والوں کو لے کر چل دو اور تم میں سے کوئی شخص پیچھے پھر کر نہ دیکھے۔ مگر تمہاری بیوی کہ جو آفت ان پر پڑنے والی ہے وہی اس پر پڑے گی۔ ان کے (عذاب کے) وعدے کا وقت صبح ہے۔ اور کیا صبح کچھ دور ہے؟	Farishton ne kaha ke Loot hum tumhare parwardigar ke farishte hain. Yeh log hargiz tum tak nahin pahunch sakein ge to kuch raat rahe se apne ghar walon ko le kar chal do aur tum mein se koi shakhs peeche phir kar na dekhe. Magar tumhari biwi ke jo aafat un par parne wali hai wohi us par paregi. Un ke (azab ke) wade ka waqt subah hai. Aur kya subah kuch door hai?
+S	بستی الٹ دی گئی	The town is overturned
+V	11:82	تو جب ہمارا حکم آیا ہم نے اس (بستی) کو (اُلٹ کر) نیچے اوپر کردیا اور ان پر پتھر کی تہہ بہ تہہ (یعنی پےدرپے) کنکریاں برسائیں	To jab hamara hukm aaya hum ne us (basti) ko (ulat kar) neeche upar kar diya aur un par patthar ki teh ba teh (yaani pay dar pay) kankariyan barsayin
+S	شکر کرنے والوں کا بدلہ	The reward of the grateful
+V	54:34	تو ہم نے ان پر کنکر بھری ہوا چلائی مگر لوط کے گھر والے کہ ہم نے ان کو پچھلی رات ہی سے بچا لیا	To hum ne un par kankar bhari hawa chalai magar Loot ke ghar wale ke hum ne un ko pichhli raat hi se bacha liya
+V	54:35	اپنے فضل سے۔ شکر کرنے والوں کو ہم ایسا ہی بدلہ دیا کرتے ہیں	Apne fazl se. Shukr karne walon ko hum aisa hi badla diya karte hain
+S	کھلی نشانی	A clear sign
+V	29:35	اور ہم نے سمجھنے والے لوگوں کے لئے اس بستی سے ایک کھلی نشانی چھوڑ دی	Aur hum ne samajhne wale logon ke liye us basti se aik khuli nishani chhor di
+T	ismail	حضرت اسماعیل علیہ السلام	Ismail, peace be upon him	5	prophet
+S	بے آب وادی	The barren valley
+V	14:37	اے پروردگار میں نے اپنی اولاد کو میدان (مکہ) میں جہاں کھیتی نہیں تیرے عزت (وادب) والے گھر کے پاس لابسائی ہے۔ اے پروردگار تاکہ یہ نماز پڑھیں تو لوگوں کے دلوں کو ایسا کر دے کہ ان کی طرف جھکے رہیں اور ان کو میوؤں سے روزی دے تاکہ (تیرا) شکر کریں	Aye parwardigar main ne apni aulad ko maidan (Makkah) mein jahan kheti nahin tere izzat (o adab) wale ghar ke paas la basai hai. Aye parwardigar taake yeh namaz parhen to logon ke dilon ko aisa kar de ke un ki taraf jhuke rahein aur un ko mewon se rozi de taake (tera) shukr karein
+S	باپ کا خواب، بیٹے کا جواب	The father's dream, the son's answer
+V	37:102	جب وہ ان کے ساتھ دوڑنے (کی عمر) کو پہنچا تو ابراہیم نے کہا کہ بیٹا میں خواب میں دیکھتا ہوں کہ (گویا) تم کو ذبح کر رہا ہوں تو تم سوچو کہ تمہارا کیا خیال ہے؟ انہوں نے کہا کہ ابا جو آپ کو حکم ہوا ہے وہی کیجیئے خدا نے چاہا تو آپ مجھے صابروں میں پایئے گا	Jab woh un ke sath daurne (ki umar) ko pahuncha to Ibrahim ne kaha ke beta main khwab mein dekhta hoon ke (goya) tum ko zibah kar raha hoon to tum socho ke tumhara kya khayal hai? Unhon ne kaha ke abba jo aap ko hukm hua hai wohi kijiye Khuda ne chaha to aap mujhe sabiron mein paiye ga
+S	حکم مان لیا	They both submit
+V	37:103	جب دونوں نے حکم مان لیا اور باپ نے بیٹے کو ماتھے کے بل لٹا دیا	Jab dono ne hukm maan liya aur baap ne bete ko mathe ke bal lita diya
+V	37:104	تو ہم نے ان کو پکارا کہ اے ابراہیم	To hum ne un ko pukara ke aye Ibrahim
+V	37:105	تم نے خواب کو سچا کر دکھایا۔ ہم نیکوکاروں کو ایسا ہی بدلہ دیا کرتے ہیں	Tum ne khwab ko sacha kar dikhaya. Hum nekokaron ko aisa hi badla diya karte hain
+S	بڑی قربانی	The great sacrifice
+V	37:107	اور ہم نے ایک بڑی قربانی کو ان کا فدیہ دیا	Aur hum ne aik bari qurbani ko un ka fidiya diya
+S	کعبہ کی بنیادیں	The foundations of the Kaaba
+V	2:127	اور جب ابراہیم اور اسمٰعیل بیت الله کی بنیادیں اونچی کر رہے تھے (تو دعا کئے جاتے تھے کہ) اے پروردگار، ہم سے یہ خدمت قبول فرما۔ بےشک تو سننے والا (اور) جاننے والا ہے	Aur jab Ibrahim aur Ismail Bait Allah ki bunyadein oonchi kar rahe thay (to dua kiye jate thay ke) aye parwardigar, hum se yeh khidmat qabool farma. Beshak tu sunne wala (aur) janne wala hai
+S	وعدے کے سچے	True to his promise
+V	19:54	اور کتاب میں اسمٰعیل کا بھی ذکر کرو وہ وعدے کے سچے اور ہمارے بھیجے ہوئے نبی تھے	Aur kitab mein Ismail ka bhi zikr karo woh wade ke sache aur hamare bheje hue nabi thay
+T	ishaq	حضرت اسحاق اور حضرت یعقوب علیہما السلام	Ishaq and Yaqub, peace be upon them	1	prophet
+S	معزز مہمان	The honoured guests
+V	51:24	بھلا تمہارے پاس ابراہیمؑ کے معزز مہمانوں کی خبر پہنچی ہے؟	Bhala tumhare paas Ibrahim ke muazziz mehmano ki khabar pahunchi hai?
+V	51:25	جب وہ ان کے پاس آئے تو سلام کہا۔ انہوں نے بھی (جواب میں) سلام کہا (دیکھا تو) ایسے لوگ کہ نہ جان نہ پہچان	Jab woh un ke paas aaye to salam kaha. Unhon ne bhi (jawab mein) salam kaha (dekha to) aise log ke na jaan na pehchan
+S	مہمانوں کی خاطر	Hospitality
+V	51:26	تو اپنے گھر جا کر ایک (بھنا ہوا) موٹا بچھڑا لائے	To apne ghar ja kar aik (bhuna hua) mota bachhra laye
+S	خوشخبری	The good news
+V	51:28	اور دل میں ان سے خوف معلوم کیا۔ (انہوں نے) کہا کہ خوف نہ کیجیئے۔ اور ان کو ایک دانشمند لڑکے کی بشارت بھی سنائی	Aur dil mein un se khauf maloom kiya. (Unhon ne) kaha ke khauf na kijiye. Aur un ko aik daanishmand larke ki basharat bhi sunai
+V	11:71	اور ابراہیم کی بیوی (جو پاس) کھڑی تھی، ہنس پڑی تو ہم نے اس کو اسحاق کی اور اسحاق کے بعد یعقوب کی خوشخبری دی	Aur Ibrahim ki biwi (jo paas) khari thi, hans pari to hum ne us ko Ishaq ki aur Ishaq ke baad Yaqoob ki khushkhabri di
+S	اللہ کی قدرت	The power of Allah
+V	11:73	انہوں نے کہا کیا تم خدا کی قدرت سے تعجب کرتی ہو؟ اے اہل بیت تم پر خدا کی رحمت اور اس کی برکتیں ہیں۔ وہ سزاوار تعریف اور بزرگوار ہے	Unhon ne kaha kya tum Khuda ki qudrat se tajjub karti ho? Aye ahl-e-Bait tum par Khuda ki rehmat aur us ki barkatein hain. Woh sazawar-e-tareef aur buzurgwar hai
+S	نیکوکار نبی	A prophet among the righteous
+V	37:112	اور ہم نے ان کو اسحاق کی بشارت بھی دی (کہ وہ) نبی (اور) نیکوکاروں میں سے (ہوں گے)	Aur hum ne un ko Ishaq ki basharat bhi di (ke woh) nabi (aur) nekokaron mein se (hon ge)
+S	نیک پیشوا	Leaders who did good
+V	21:72	اور ہم نے ابراہیم کو اسحق عطا کئے۔ اور مستزاد برآں یعقوب۔ اور سب کو نیک بخت کیا	Aur hum ne Ibrahim ko Ishaq ata kiye. Aur mustazad bar-aan Yaqoob. Aur sab ko nek bakht kiya
+V	21:73	اور ان کو پیشوا بنایا کہ ہمارے حکم سے ہدایت کرتے تھے اور ان کو نیک کام کرنے اور نماز پڑھنے اور زکوٰة دینے کا حکم بھیجا۔ اور وہ ہماری عبادت کیا کرتے تھے	Aur un ko peshwa banaya ke hamare hukm se hidayat karte thay aur un ko nek kaam karne aur namaz parhne aur zakat dene ka hukm bheja. Aur woh hamari ibadat kiya karte thay
+T	yusuf	حضرت یوسف علیہ السلام	Yusuf, peace be upon him	1	prophet
+S	گیارہ ستاروں کا خواب	The dream of eleven stars
+V	12:4	جب یوسف نے اپنے والد سے کہا کہ ابا میں نے (خواب میں) گیارہ ستاروں اور سورج اور چاند کو دیکھا ہے۔ دیکھتا (کیا) ہوں کہ وہ مجھے سجدہ کر رہے ہیں	Jab Yusuf ne apne walid se kaha ke abba main ne (khwab mein) gyarah sitaron aur sooraj aur chaand ko dekha hai. Dekhta (kya) hoon ke woh mujhe sajda kar rahe hain
+S	گہرا کنواں	The deep well
+V	12:15	غرض جب وہ اس کو لے گئے اور اس بات پر اتفاق کرلیا کہ اس کو گہرے کنویں میں ڈال دیں۔ تو ہم نے یوسف کی طرف وحی بھیجی کہ (ایک وقت ایسا آئے گا کہ) تم ان کے اس سلوک سے آگاہ کرو گے اور ان کو (اس وحی کی) کچھ خبر نہ ہوگی	Garz jab woh us ko le gaye aur us baat par ittefaq kar liya ke us ko gehre kunwein mein daal dein. To hum ne Yusuf ki taraf wahi bheji ke (aik waqt aisa aaye ga ke) tum un ke us sulook se aagah karo ge aur un ko (us wahi ki) kuch khabar na hogi
+S	یعقوب علیہ السلام کا صبر	The patience of Yaqub
+V	12:18	اور ان کے کرتے پر جھوٹ موٹ کا لہو بھی لگا لائے۔ یعقوب نے کہا (کہ حقیقت حال یوں نہیں ہے) بلکہ تم اپنے دل سے (یہ) بات بنا لائے ہو۔ اچھا صبر (کہ وہی) خوب (ہے) اور جو تم بیان کرتے ہو اس کے بارے میں خدا ہی سے مدد مطلوب ہے	Aur un ke kurte par jhoot moot ka lahu bhi laga laye. Yaqoob ne kaha (ke haqeeqat haal yun nahin hai) balke tum apne dil se (yeh) baat bana laye ho. Achha sabr (ke wohi) khoob (hai) aur jo tum bayan karte ho us ke bare mein Khuda hi se madad matloob hai
+S	قافلہ آ پہنچا	A caravan comes
+V	12:19	(اب خدا کی شان دیکھو کہ اس کنویں کے قریب) ایک قافلہ آوارد ہوا اور انہوں نے (پانی کے لیے) اپنا سقا بھیجا۔ اس نے کنویں میں ڈول لٹکایا (تو یوسف اس سے لٹک گئے) وہ بولا زہے قسمت یہ تو (نہایت حسین) لڑکا ہے۔ اور اس کو قیمتی سرمایہ سمجھ کر چھپا لیا اور جو کچھ وہ کرتے تھے خدا کو سب معلوم تھا	(Ab Khuda ki shaan dekho ke us kunwein ke qareeb) aik qafla aa warid hua aur unhon ne (paani ke liye) apna saqqa bheja. Us ne kunwein mein dol latkaya (to Yusuf us se latak gaye) woh bola zahe qismat yeh to (nihayat haseen) larka hai. Aur us ko qeemti sarmaya samajh kar chhupa liya aur jo kuch woh karte thay Khuda ko sab maloom tha
+S	گناہ سے بہتر قید	Prison rather than sin
+V	12:33	یوسف نے دعا کی کہ پروردگار جس کام کی طرف یہ مجھے بلاتی ہیں اس کی نسبت مجھے قید پسند ہے۔ اور اگر تو مجھ سے ان کے فریب کو نہ ہٹائے گا تو میں ان کی طرف مائل ہوجاؤں گا اور نادانوں میں داخل ہوجاؤں گا	Yusuf ne dua ki ke parwardigar jis kaam ki taraf yeh mujhe bulati hain us ki nisbat mujhe qaid pasand hai. Aur agar tu mujh se un ke fareb ko na hataye ga to main un ki taraf mail ho jaoon ga aur nadanon mein dakhil ho jaoon ga
+S	بادشاہ کا خواب	The dream of the king
+V	12:43	اور بادشاہ نے کہا کہ میں (نے خواب دیکھا ہے) دیکھتا (کیا) ہوں کہ سات موٹی گائیں ہیں جن کو سات دبلی گائیں کھا رہی ہیں اور سات خوشے سبز ہیں اور (سات) خشک۔ اے سردارو! اگر تم خوابوں کی تعبیر دے سکتے ہو تو مجھے میرے خواب کی تعبیر بتاؤ	Aur badshah ne kaha ke main (ne khwab dekha hai) dekhta (kya) hoon ke saat moti gayein hain jin ko saat dubli gayein kha rahi hain aur saat khoshe sabz hain aur (saat) khushk. Aye sardaro! Agar tum khwabon ki tabeer de sakte ho to mujhe mere khwab ki tabeer batao
+S	سات سال کی کھیتی	Seven years of harvest
+V	12:47	انہوں نے کہا کہ تم لوگ سات سال متواتر کھیتی کرتے رہوگے تو جو (غلّہ) کاٹو تو تھوڑے سے غلّے کے سوا جو کھانے میں آئے اسے خوشوں میں ہی رہنے دینا	Unhon ne kaha ke tum log saat saal mutawatir kheti karte rahoge to jo (ghalla) kaato to thore se ghalle ke siwa jo khane mein aaye use khoshon mein hi rehne dena
+S	ملک کے خزانے	The stores of the land
+V	12:55	(یوسف نے) کہا مجھے اس ملک کے خزانوں پر مقرر کر دیجیئے کیونکہ میں حفاظت بھی کرسکتا ہوں اور اس کام سے واقف ہوں	(Yusuf ne) kaha mujhe us mulk ke khazanon par muqarrar kar dijiye kyunke mein hifazat bhi kar sakta hoon aur us kaam se waqif hoon
+S	میں ہی یوسف ہوں	I am Yusuf
+V	12:90	وہ بولے کیا تم ہی یوسف ہو؟ انہوں نے کہا ہاں میں ہی یوسف ہوں۔ اور (بنیامین کی طرف اشارہ کرکے کہنے لگے) یہ میرا بھائی ہے خدا نے ہم پر بڑا احسان کیا ہے۔ جو شخص خدا سے ڈرتا اور صبر کرتا ہے تو خدا نیکوکاروں کا اجر ضائع نہیں کرتا	Woh bole kya tum hi Yusuf ho? Unhon ne kaha haan main hi Yusuf hoon. Aur (Binyamin ki taraf ishara kar ke kehne lage) yeh mera bhai hai Khuda ne hum par bara ehsan kiya hai. Jo shakhs Khuda se darta aur sabr karta hai to Khuda nekokaron ka ajar zaya nahin karta
+S	آج کوئی ملامت نہیں	No blame on you today
+V	12:92	(یوسف نے) کہا کہ آج کے دن سے تم پر کچھ عتاب (وملامت) نہیں ہے۔ خدا تم کو معاف کرے۔ اور وہ بہت رحم کرنے والا ہے	(Yusuf ne) kaha ke aaj ke din se tum par kuch itaab (o malamat) nahin hai. Khuda tum ko maaf kare. Aur woh bohat reham karne wala hai
+S	کرتے کی خوشخبری	The shirt brings good news
+V	12:96	جب خوشخبری دینے والا آ پہنچا تو کرتہ یعقوب کے منہ پر ڈال دیا اور وہ بینا ہو گئے (اور بیٹوں سے) کہنے لگے کیا میں نے تم سے نہیں کہا تھا کہ میں خدا کی طرف سے وہ باتیں جانتا ہوں جو تم نہیں جانتے	Jab khushkhabri dene wala aa pahuncha to kurta Yaqoob ke munh par daal diya aur woh beena ho gaye (aur beton se) kehne lage kya main ne tum se nahin kaha tha ke main Khuda ki taraf se woh baatein janta hoon jo tum nahin jante
+S	یوسف علیہ السلام کی دعا	The dua of Yusuf
+V	12:101	(جب یہ سب باتیں ہولیں تو یوسف نے خدا سے دعا کی کہ) اے میرے پروردگار تو نے مجھ کو حکومت سے بہرہ دیا اور خوابوں کی تعبیر کا علم بخشا۔ اے آسمانوں اور زمین کے پیدا کرنے والے تو ہی دنیا اور آخرت میں میرا کارساز ہے۔ تو مجھے (دنیا سے) اپنی اطاعت (کی حالت) میں اٹھائیو اور (آخرت میں) اپنے نیک بندوں میں داخل کیجیو	(Jab yeh sab baatein ho leen to Yusuf ne Khuda se dua ki ke) aye mere parwardigar tu ne mujh ko hukoomat se behra diya aur khwabon ki tabeer ka ilm bakhsha. Aye aasmanon aur zameen ke paida karne wale tu hi dunya aur aakhirat mein mera karsaz hai. Tu mujhe (dunya se) apni itaat (ki halat) mein uthaiyo aur (aakhirat mein) apne nek bandon mein dakhil kijiyo
+T	ayyub	حضرت ایوب علیہ السلام	Ayyub, peace be upon him	2	prophet
+S	بیماری میں دعا	A dua in illness
+V	21:83	اور ایوب کو (یاد کرو) جب انہوں نے اپنے پروردگار سے دعا کی کہ مجھے ایذا ہو رہی ہے اور تو سب سے بڑھ کر رحم کرنے والا ہے	Aur Ayyub ko (yaad karo) jab unhon ne apne parwardigar se dua ki ke mujhe eza ho rahi hai aur tu sab se barh kar reham karne wala hai
+S	ٹھنڈا چشمہ	The cool spring
+V	38:42	(ہم نے کہا کہ زمین پر) لات مارو (دیکھو) یہ (چشمہ نکل آیا) نہانے کو ٹھنڈا اور پینے کو (شیریں)	(Hum ne kaha ke zameen par) laat maaro (dekho) yeh (chashma nikal aaya) nahane ko thanda aur peene ko (shereen)
+S	دعا قبول ہوئی	His call was answered
+V	21:84	تو ہم نے ان کی دعا قبول کرلی اور جو ان کو تکلیف تھی وہ دور کردی اور ان کو بال بچے بھی عطا فرمائے اور اپنی مہربانی کے ساتھ اتنے ہی اور (بخشے) اور عبادت کرنے والوں کے لئے (یہ) نصیحت ہے	To hum ne un ki dua qabool kar li aur jo un ko takleef thi woh door kar di aur un ko baal bache bhi ata farmaye aur apni meharbani ke sath itne hi aur (bakhshe) aur ibadat karne walon ke liye (yeh) naseehat hai
+S	اللہ کی طرف سے رحمت	A mercy from Allah
+V	38:43	اور ہم نے ان کو اہل و عیال اور ان کے ساتھ ان کے برابر اور بخشے۔ (یہ) ہماری طرف سے رحمت اور عقل والوں کے لئے نصیحت تھی	Aur hum ne un ko ahl o ayal aur un ke sath un ke barabar aur bakhshe. (Yeh) hamari taraf se rehmat aur aqal walon ke liye naseehat thi
+S	بہت خوب بندے	An excellent servant
+V	38:44	اور اپنے ہاتھ میں جھاڑو لو اور اس سے مارو اور قسم نہ توڑو۔ بےشک ہم نے ان کو ثابت قدم پایا۔ بہت خوب بندے تھے بےشک وہ رجوع کرنے والے تھے	Aur apne haath mein jhaaro lo aur us se maaro aur qasam na toro. Beshak hum ne un ko saabit qadam paya. Bohat khoob bande thay beshak woh ruju karne wale thay
+T	shuaib	حضرت شعیب علیہ السلام	Shuayb, peace be upon him	2	prophet
+S	قوم کو نصیحت	Advice to his people
+V	26:177	جب ان سے شعیب نے کہا کہ تم ڈرتے کیوں نہیں؟	Jab un se Shuaib ne kaha ke tum darte kyun nahin?
+V	26:178	میں تو تمہارا امانت دار پیغمبر ہوں	Main to tumhara amanat daar paighambar hoon
+S	پورا ناپو، پورا تولو	Full measure and true weight
+V	26:181	(دیکھو) پیمانہ پورا بھرا کرو اور نقصان نہ کیا کرو	(Dekho) paimana poora bhara karo aur nuqsan na kiya karo
+V	26:182	اور ترازو سیدھی رکھ کر تولا کرو	Aur tarazu seedhi rakh kar tola karo
+V	26:183	اور لوگوں کو ان کی چیزیں کم نہ دیا کرو اور ملک میں فساد نہ کرتے پھرو	Aur logon ko un ki cheezein kam na diya karo aur mulk mein fasad na karte phiro
+S	اصلاح کی کوشش	He only wants to set things right
+V	11:88	انہوں نے کہا کہ اے قوم! دیکھو تو اگر میں اپنے پروردگار کی طرف سے دلیل روشن پر ہوں اور اس نے اپنے ہاں سے مجھے نیک روزی دی ہو (تو کیا میں ان کے خلاف کروں گا؟) اور میں نہیں چاہتا کہ جس امر سے میں تمہیں منع کروں خود اس کو کرنے لگوں۔ میں تو جہاں تک مجھ سے ہوسکے (تمہارے معاملات کی) اصلاح چاہتا ہوں اور (اس بارے میں) مجھے توفیق کا ملنا خدا ہی (کے فضل) سے ہے۔ میں اسی پر بھروسہ رکھتا ہوں اور اس کی طرف رجوع کرتا ہوں	Unhon ne kaha ke aye qaum! Dekho to agar main apne parwardigar ki taraf se daleel-e-roshan par hoon aur us ne apne haan se mujhe nek rozi di ho (to kya main un ke khilaf karoon ga?) Aur main nahin chahta ke jis amr se main tumhein mana karoon khud us ko karne lagoon. Main to jahan tak mujh se ho sake (tumhare muamlat ki) islah chahta hoon aur (us bare mein) mujhe taufeeq ka milna Khuda hi (ke fazl) se hai. Main usi par bharosa rakhta hoon aur us ki taraf ruju karta hoon
+S	سائبان کا عذاب	The day of the shadow
+V	26:189	تو ان لوگوں نے ان کو جھٹلایا، پس سائبان کے عذاب نے ان کو آ پکڑا۔ بےشک وہ بڑے (سخت) دن کا عذاب تھا	To un logon ne un ko jhutlaya, pas saiban ke azab ne un ko aa pakra. Beshak woh bare (sakht) din ka azab tha
+S	ایمان والوں کی نجات	The believers are rescued
+V	11:94	اور جب ہمارا حکم آپہنچا تو ہم نے شعیب کو اور جو لوگ ان کے ساتھ ایمان لائے تھے ان کو تو اپنی رحمت سے بچا لیا۔ اور جو لوگ ظالم تھے، ان کو چنگھاڑ نے آدبوچا تو وہ اپنے گھروں میں اوندھے پڑے رہ گئے	Aur jab hamara hukm aa pahuncha to hum ne Shuaib ko aur jo log un ke sath iman laye thay un ko to apni rehmat se bacha liya. Aur jo log zalim thay, un ko chinghar ne aa dabocha to woh apne gharon mein aundhe pare reh gaye
+T	musa	حضرت موسیٰ علیہ السلام	Musa, peace be upon him	12	prophet
+S	دریا میں ایک صندوق	A chest on the river
+V	28:7	اور ہم نے موسٰی کی ماں کی طرف وحی بھیجی کہ اس کو دودھ پلاؤ جب تم کو اس کے بارے میں کچھ خوف پیدا ہو تو اسے دریا میں ڈال دینا اور نہ تو خوف کرنا اور نہ رنج کرنا۔ ہم اس کو تمہارے پاس واپس پہنچا دیں گے اور (پھر) اُسے پیغمبر بنا دیں گے	Aur hum ne Musa ki maan ki taraf wahi bheji ke us ko doodh pilao jab tum ko us ke bare mein kuch khauf paida ho to use darya mein daal dena aur na to khauf karna aur na ranj karna. Hum us ko tumhare paas wapas pahuncha dein ge aur (phir) use paighambar bana dein ge
+S	ماں کے پاس واپسی	Back to his mother
+V	28:13	تو ہم نے (اس طریق سے) اُن کو ان کی ماں کے پاس واپس پہنچا دیا تاکہ اُن کی آنکھیں ٹھنڈی ہوں اور وہ غم نہ کھائیں اور معلوم کریں کہ خدا کا وعدہ سچا ہے لیکن یہ اکثر نہیں جانتے	To hum ne (us tareeq se) un ko un ki maan ke paas wapas pahuncha diya taake un ki aankhein thandi hon aur woh gham na khayein aur maloom karein ke Khuda ka wada sacha hai lekin yeh aksar nahin jante
+S	مدین کا سایہ	The shade of Madyan
+V	28:24	تو موسٰی نے اُن کے لئے (بکریوں کو) پانی پلا دیا پھر سائے کی طرف چلے گئے۔ اور کہنے لگے کہ پروردگار میں اس کا محتاج ہوں کہ تو مجھ پر اپنی نعمت نازل فرمائے	To Musa ne un ke liye (bakriyon ko) paani pila diya phir saye ki taraf chale gaye. Aur kehne lage ke parwardigar main us ka mohtaj hoon ke tu mujh par apni nemat nazil farmaye
+S	طور کی طرف آگ	A fire by Mount Tur
+V	28:29	جب موسٰی نے مدت پوری کردی اور اپنے گھر کے لوگوں کو لے کر چلے تو طور کی طرف سے آگ دکھائی دی تو اپنے گھر والوں سے کہنے لگے کہ تم یہاں ٹھیرو۔ مجھے آگ نظر آئی ہے شاید میں وہاں سے (رستے کا) کچھ پتہ لاؤں یا آگ کا انگارہ لے آؤں تاکہ تم تاپو	Jab Musa ne muddat poori kar di aur apne ghar ke logon ko le kar chale to Toor ki taraf se aag dikhayi di to apne ghar walon se kehne lage ke tum yahan thehro. Mujhe aag nazar aayi hai shayad main wahan se (raste ka) kuch pata laoon ya aag ka angara le aaoon taake tum taapo
+S	مبارک وادی	The blessed valley
+V	28:30	جب اس کے پاس پہنچے تو میدان کے دائیں کنارے سے ایک مبارک جگہ میں ایک درخت میں سے آواز آئی کہ موسٰی میں تو خدائے رب العالمین ہوں	Jab us ke paas pahunche to maidan ke dayein kinare se aik mubarak jagah mein aik darakht mein se awaz aayi ke Musa main to Khuda-e-Rabb-ul-Aalameen hoon
+S	لاٹھی	The staff
+V	20:17	اور موسی یہ تمہارے داہنے ہاتھ میں کیا ہے	Aur Musa yeh tumhare dahine haath mein kya hai
+V	20:18	انہوں نے کہا یہ میری لاٹھی ہے۔ اس پر میں سہارا لگاتا ہوں اور اس سے اپنی بکریوں کے لئے پتے جھاڑتا ہوں اور اس میں میرے لئے اور بھی کئی فائدے ہیں	Unhon ne kaha yeh meri lathi hai. Us par main sahara lagata hoon aur us se apni bakriyon ke liye patte jharta hoon aur us mein mere liye aur bhi kai faide hain
+S	پہلی نشانی	The first sign
+V	20:19	فرمایا کہ موسیٰ اسے ڈال دو	Farmaya ke Musa use daal do
+V	20:20	تو انہوں نے اس کو ڈال دیا اور وہ ناگہاں سانپ بن کر دوڑنے لگا	To unhon ne us ko daal diya aur woh nagahan saanp ban kar daurne laga
+V	20:21	خدا نے فرمایا کہ اسے پکڑ لو اور ڈرنا مت۔ ہم اس کو ابھی اس کی پہلی حالت پر لوٹا دیں گے	Khuda ne farmaya ke use pakar lo aur darna mat. Hum us ko abhi us ki pehli halat par lota dein ge
+S	دوسری نشانی	The second sign
+V	20:22	اور اپنا ہاتھ اپنی بغل سے لگالو وہ کسی عیب (وبیماری) کے بغیر سفید (چمکتا دمکتا) نکلے گا۔ (یہ) دوسری نشانی (ہے)	Aur apna haath apni baghal se laga lo woh kisi aib (o bimari) ke baghair safaid (chamakta damakta) nikle ga. (Yeh) doosri nishani (hai)
+S	سینہ کھولنے کی دعا	The dua for an open heart
+V	20:25	کہا میرے پروردگار (اس کام کے لئے) میرا سینہ کھول دے	Kaha mere parwardigar (us kaam ke liye) mera seena khol de
+V	20:26	اور میرا کام آسان کردے	Aur mera kaam aasan kar de
+V	20:27	اور میری زبان کی گرہ کھول دے	Aur meri zaban ki girah khol de
+V	20:28	تاکہ وہ بات سمجھ لیں	Taake woh baat samajh lein
+S	جادوگر ایمان لے آئے	The magicians believe
+V	7:117	(اس وقت) ہم نے موسیٰ کی طرف وحی بھیجی کہ تم بھی اپنی لاٹھی ڈال دو۔ وہ فوراً (سانپ بن کر) جادوگروں کے بنائے ہوئے سانپوں کو (ایک ایک کرکے) نگل جائے گی	(Us waqt) hum ne Musa ki taraf wahi bheji ke tum bhi apni lathi daal do. Woh fauran (saanp ban kar) jadugaron ke banaye hue saanpon ko (aik aik kar ke) nigal jaye gi
+V	7:120	(یہ کیفیت دیکھ کر) جادوگر سجدے میں گر پڑے	(Yeh kaifiyat dekh kar) jadugar sajde mein gir pare
+V	7:121	اور کہنے لگے کہ ہم جہان کے پروردگار پر ایمان لائے	Aur kehne lage ke hum jahan ke parwardigar par iman laye
+S	میرا رب میرے ساتھ ہے	My Lord is with me
+V	26:61	جب دونوں جماعتیں آمنے سامنے ہوئیں تو موسیٰ کے ساتھی کہنے لگے کہ ہم تو پکڑ لئے گئے	Jab dono jamaatein aamne samne hui to Musa ke sathi kehne lage ke hum to pakar liye gaye
+V	26:62	موسیٰ نے کہا ہرگز نہیں میرا پروردگار میرے ساتھ ہے وہ مجھے رستہ بتائے گا	Musa ne kaha hargiz nahin mera parwardigar mere sath hai woh mujhe rasta bataye ga
+S	سمندر پھٹ گیا	The sea splits
+V	26:63	اس وقت ہم نے موسیٰ کی طرف وحی بھیجی کہ اپنی لاٹھی دریا پر مارو۔ تو دریا پھٹ گیا۔ اور ہر ایک ٹکڑا (یوں) ہوگیا (کہ) گویا بڑا پہاڑ (ہے)	Us waqt hum ne Musa ki taraf wahi bheji ke apni lathi darya par maaro. To darya phat gaya. Aur har aik tukra (yun) ho gaya (ke) goya bara pahar (hai)
+S	نجات	Rescue
+V	26:65	اور موسیٰ اور ان کے ساتھ والوں کو تو بچا لیا	Aur Musa aur un ke sath walon ko to bacha liya
+V	26:66	پھر دوسروں کو ڈبو دیا	Phir doosron ko dubo diya
+S	بارہ چشمے	Twelve springs
+V	2:60	اور جب موسیٰ نے اپنی قوم کے لیے (خدا سے) پانی مانگا تو ہم نے کہا کہ اپنی لاٹھی پتھر پر مارو۔ (انہوں نے لاٹھی ماری) تو پھر اس میں سے بارہ چشمے پھوٹ نکلے، اور تمام لوگوں نے اپنا اپنا گھاٹ معلوم کر (کے پانی پی) لیا۔ (ہم نے حکم دیا کہ) خدا کی (عطا فرمائی ہوئی) روزی کھاؤ اور پیو، مگر زمین میں فساد نہ کرتے پھرنا	Aur jab Musa ne apni qaum ke liye (Khuda se) paani maanga to hum ne kaha ke apni lathi patthar par maaro. (Unhon ne lathi maari) to phir us mein se barah chashme phoot nikle, aur tamam logon ne apna apna ghaat maloom kar (ke paani pi) liya. (Hum ne hukm diya ke) Khuda ki (ata farmai hui) rozi khao aur piyo, magar zameen mein fasad na karte phirna
+S	اللہ کا کلام	Allah speaks to him
+V	7:144	(خدا نے) فرمایا موسیٰ میں نے تم کو اپنے پیغام اور اپنے کلام سے لوگوں سے ممتاز کیا ہے۔ تو جو میں نے تم کو عطا کیا ہے اسے پکڑ رکھو اور (میرا) شکر بجالاؤ	(Khuda ne) farmaya Musa main ne tum ko apne paigham aur apne kalam se logon se mumtaz kiya hai. To jo main ne tum ko ata kiya hai use pakar rakho aur (mera) shukr baja lao
+T	harun	حضرت ہارون علیہ السلام	Harun, peace be upon him	1	prophet
+S	بھائی کے لیے دعا	A dua for his brother
+V	20:29	اور میرے گھر والوں میں سے (ایک کو) میرا وزیر (یعنی مددگار) مقرر فرما	Aur mere ghar walon mein se (aik ko) mera wazeer (yaani madadgar) muqarrar farma
+V	20:30	(یعنی) میرے بھائی ہارون کو	(Yaani) mere bhai Haroon ko
+V	20:31	اس سے میری قوت کو مضبوط فرما	Us se meri quwwat ko mazboot farma
+V	20:32	اور اسے میرے کام میں شریک کر	Aur use mere kaam mein shareek kar
+S	اللہ کو بہت یاد کریں	To remember Allah much
+V	20:33	تاکہ ہم تیری بہت سی تسبیح کریں	Taake hum teri bohat si tasbeeh karein
+V	20:34	اور تجھے کثرت سے یاد کریں	Aur tujhe kasrat se yaad karein
+S	دعا قبول ہو گئی	The dua is granted
+V	20:36	فرمایا موسیٰ تمہاری دعا قبول کی گئی	Farmaya Musa tumhari dua qabool ki gayi
+V	19:53	اور اپنی مہربانی سے اُن کو اُن کا بھائی ہارون پیغمبر عطا کیا	Aur apni meharbani se un ko un ka bhai Haroon paighambar ata kiya
+S	نرمی سے بات	Speak to him gently
+V	20:44	اور اس سے نرمی سے بات کرنا شاید وہ غور کرے یا ڈر جائے	Aur us se narmi se baat karna shayad woh ghaur kare ya dar jaye
+S	میں تمہارے ساتھ ہوں	I am with you both
+V	20:46	خدا نے فرمایا کہ ڈرو مت میں تمہارے ساتھ ہوں (اور) سنتا اور دیکھتا ہوں	Khuda ne farmaya ke daro mat main tumhare sath hoon (aur) sunta aur dekhta hoon
+S	قوم کو سمجھایا	He warns the people
+V	20:90	اور ہارون نے ان سے پہلے ہی کہہ دیا تھا کہ لوگو اس سے صرف تمہاری آزمائش کی گئی ہے۔ اور تمہارا پروردگار تو خدا ہے تو میری پیروی کرو اور میرا کہا مانو	Aur Haroon ne un se pehle hi keh diya tha ke logo us se sirf tumhari azmaish ki gayi hai. Aur tumhara parwardigar to Khuda hai to meri pairwi karo aur mera kaha mano
+S	موسیٰ اور ہارون پر سلام	Peace upon Musa and Harun
+V	37:120	کہ موسیٰ اور ہارون پر سلام	Ke Musa aur Haroon par salam
+V	37:121	بےشک ہم نیکوکاروں کو ایسا ہی بدلہ دیا کرتے ہیں	Beshak hum nekokaron ko aisa hi badla diya karte hain
+V	37:122	وہ دونوں ہمارے مومن بندوں میں سے تھے	Woh dono hamare momin bandon mein se thay
+T	dawud	حضرت داؤد علیہ السلام	Dawud, peace be upon him	3	prophet
+S	قوت والے بندے	A servant of strength
+V	38:17	(اے پیغمبر) یہ جو کچھ کہتے ہیں اس پر صبر کرو۔ اور ہمارے بندے داؤد کو یاد کرو جو صاحب قوت تھے (اور) بےشک وہ رجوع کرنے والے تھے	(Aye paighambar) yeh jo kuch kehte hain us par sabr karo. Aur hamare bande Dawood ko yaad karo jo sahib-e-quwwat thay (aur) beshak woh ruju karne wale thay
+S	پہاڑ اور پرندے تسبیح کرتے	Mountains and birds glorify with him
+V	38:18	ہم نے پہاڑوں کو ان کے زیر فرمان کردیا تھا کہ صبح وشام ان کے ساتھ (خدائے) پاک (کا) ذکر کرتے تھے	Hum ne paharon ko un ke zer-e-farman kar diya tha ke subah o shaam un ke sath (Khuda-e) paak (ka) zikr karte thay
+V	38:19	اور پرندوں کو بھی کہ جمع رہتے تھے۔ سب ان کے فرمانبردار تھے	Aur parindon ko bhi ke jama rehte thay. Sab un ke farmanbardar thay
+S	لوہا نرم ہو گیا	Iron made soft
+V	34:10	اور ہم نے داؤد کو اپنی طرف سے برتری بخشی تھی۔ اے پہاڑو ان کے ساتھ تسبیح کرو اور پرندوں کو (ان کا مسخر کردیا) اور ان کے لئے ہم نے لوہے کو نرم کردیا	Aur hum ne Dawood ko apni taraf se bartari bakhshi thi. Aye paharo un ke sath tasbeeh karo aur parindon ko (un ka musakhkhar kar diya) aur un ke liye hum ne lohe ko narm kar diya
+S	زرہیں بنانا	Making coats of mail
+V	34:11	کہ کشادہ زرہیں بناؤ اور کڑیوں کو اندازے سے جوڑو اور نیک عمل کرو۔ جو عمل تم کرتے ہو میں ان کو دیکھنے والا ہوں	Ke kushada zirhein banao aur kariyon ko andaze se joro aur nek amal karo. Jo amal tum karte ho main un ko dekhne wala hoon
+V	21:80	اور ہم نے تمہارے لئے ان کو ایک (طرح) کا لباس بنانا بھی سکھا دیا تاکہ تم کو لڑائی (کے ضرر) سے بچائے۔ پس تم کو شکرگزار ہونا چاہیئے	Aur hum ne tumhare liye un ko aik (tarah) ka libas banana bhi sikha diya taake tum ko larai (ke zarar) se bachaye. Pas tum ko shukarguzar hona chahiye
+S	حکمت اور فیصلہ	Wisdom and judgement
+V	38:20	اور ہم نے ان کی بادشاہی کو مستحکم کیا اور ان کو حکمت عطا کی اور (خصومت کی) بات کا فیصلہ (سکھایا)	Aur hum ne un ki badshahi ko mustahkam kiya aur un ko hikmat ata ki aur (khusoomat ki) baat ka faisla (sikhaya)
+S	انصاف کا حکم	The command to be just
+V	38:26	اے داؤد ہم نے تم کو زمین میں بادشاہ بنایا ہے تو لوگوں میں انصاف کے فیصلے کیا کرو اور خواہش کی پیروی نہ کرنا کہ وہ تمہیں خدا کے رستے سے بھٹکا دے گی۔ جو لوگ خدا کے رستے سے بھٹکتے ہیں ان کے لئے سخت عذاب (تیار) ہے کہ انہوں نے حساب کے دن کو بھلا دیا	Aye Dawood hum ne tum ko zameen mein badshah banaya hai to logon mein insaf ke faisle kiya karo aur khwahish ki pairwi na karna ke woh tumhein Khuda ke raste se bhatka de gi. Jo log Khuda ke raste se bhatakte hain un ke liye sakht azab (tayyar) hai ke unhon ne hisaab ke din ko bhala diya
+T	sulaiman	حضرت سلیمان علیہ السلام	Sulaiman, peace be upon him	7	prophet
+S	پرندوں کی بولی	The speech of birds
+V	27:16	اور سلیمان اور داؤد کے قائم مقام ہوئے۔ اور کہنے لگے کہ لوگو! ہمیں (خدا کی طرف سے) جانوروں کی بولی سکھائی گئی ہے اور ہر چیز عنایت فرمائی گئی ہے۔ بےشک یہ (اُس کا) صریح فضل ہے	Aur Sulaiman aur Dawood ke qaim maqam hue. Aur kehne lage ke logo! Hamein (Khuda ki taraf se) janwaron ki boli sikhai gayi hai aur har cheez inayat farmai gayi hai. Beshak yeh (us ka) sareeh fazl hai
+S	بے مثال بادشاہی	A kingdom like no other
+V	38:35	(اور) دعا کی کہ اے پروردگار مجھے مغفرت کر اور مجھ کو ایسی بادشاہی عطا کر کہ میرے بعد کسی کو شایاں نہ ہو۔ بےشک تو بڑا عطا فرمانے والا ہے	(Aur) dua ki ke aye parwardigar mujhe maghfirat kar aur mujh ko aisi badshahi ata kar ke mere baad kisi ko shayan na ho. Beshak tu bara ata farmane wala hai
+S	ہوا تابع کر دی	The wind is made to serve him
+V	34:12	اور ہوا کو (ہم نے) سلیمان کا تابع کردیا تھا اس کی صبح کی منزل ایک مہینے کی راہ ہوتی اور شام کی منزل بھی مہینے بھر کی ہوتی۔ اور ان کے لئے ہم نے تانبے کا چشمہ بہا دیا تھا اور جِنّوں میں سے ایسے تھے جو ان کے پروردگار کے حکم سے ان کے آگے کام کرتے تھے۔ اور جو کوئی ان میں سے ہمارے حکم سے پھرے گا اس کو ہم (جہنم کی) آگ کا مزہ چکھائیں گے	Aur hawa ko (hum ne) Sulaiman ka tabe kar diya tha us ki subah ki manzil aik mahine ki raah hoti aur shaam ki manzil bhi mahine bhar ki hoti. Aur un ke liye hum ne taanbe ka chashma baha diya tha aur jinnon mein se aise thay jo un ke parwardigar ke hukm se un ke aage kaam karte thay. Aur jo koi un mein se hamare hukm se phire ga us ko hum (jahannam ki) aag ka maza chakhayein ge
+S	چیونٹی کی بات	What the ant said
+V	27:18	یہاں تک کہ جب چیونٹیوں کے میدان میں پہنچے تو ایک چیونٹی نے کہا کہ چیونٹیو اپنے اپنے بلوں میں داخل ہو جاؤ ایسا نہ ہو کہ سلیمان اور اس کے لشکر تم کو کچل ڈالیں اور ان کو خبر بھی نہ ہو	Yahan tak ke jab cheentiyon ke maidan mein pahunche to aik cheenti ne kaha ke cheentiyo apne apne bilon mein dakhil ho jao aisa na ho ke Sulaiman aur us ke lashkar tum ko kuchal dalein aur un ko khabar bhi na ho
+S	شکر کی دعا	The dua of gratitude
+V	27:19	تو وہ اس کی بات سن کر ہنس پڑے اور کہنے لگے کہ اے پروردگار! مجھے توفیق عطا فرما کہ جو احسان تونے مجھ پر اور میرے ماں باپ پر کئے ہیں ان کا شکر کروں اور ایسے نیک کام کروں کہ تو ان سے خوش ہوجائے اور مجھے اپنی رحمت سے اپنے نیک بندوں میں داخل فرما	To woh us ki baat sun kar hans pare aur kehne lage ke aye parwardigar! Mujhe taufeeq ata farma ke jo ehsan tu ne mujh par aur mere maan baap par kiye hain un ka shukr karoon aur aise nek kaam karoon ke tu un se khush ho jaye aur mujhe apni rehmat se apne nek bandon mein dakhil farma
+S	ہدہد کی خبر	The news of the hoopoe
+V	27:20	انہوں نے جانوروں کا جائزہ لیا تو کہنے لگے کیا سبب ہے کہ ہُدہُد نظر نہیں آتا۔ کیا کہیں غائب ہوگیا ہے؟	Unhon ne janwaron ka jaiza liya to kehne lage kya sabab hai ke hudhud nazar nahin aata. Kya kahin ghaib ho gaya hai?
+V	27:22	ابھی تھوڑی ہی دیر ہوئی تھی کہ ہُدہُد آ موجود ہوا اور کہنے لگا کہ مجھے ایک ایسی چیز معلوم ہوئی ہے جس کی آپ کو خبر نہیں اور میں آپ کے پاس (شہر) سبا سے ایک سچی خبر لے کر آیا ہوں	Abhi thori hi der hui thi ke hudhud aa maujood hua aur kehne laga ke mujhe aik aisi cheez maloom hui hai jis ki aap ko khabar nahin aur main aap ke paas (shehr) Saba se aik sachi khabar le kar aaya hoon
+S	ملکہ سبا کا تخت	The throne of the Queen of Sheba
+V	27:40	ایک شخص جس کو کتاب الہیٰ کا علم تھا کہنے لگا کہ میں آپ کی آنکھ کے جھپکنے سے پہلے پہلے اسے آپ کے پاس حاضر کئے دیتا ہوں۔ جب سلیمان نے تخت کو اپنے پاس رکھا ہوا دیکھا تو کہا کہ یہ میرے پروردگار کا فضل ہے تاکہ مجھے آزمائے کہ میں شکر کرتا ہوں یا کفران نعمت کرتا ہوں اور جو شکر کرتا ہے تو اپنے ہی فائدے کے لئے شکر کرتا ہے اور جو ناشکری کرتا ہے تو میرا پروردگار بےپروا (اور) کرم کرنے والا ہے	Aik shakhs jis ko kitab-e-Ilahi ka ilm tha kehne laga ke main aap ki aankh ke jhapakne se pehle pehle use aap ke paas hazir kiye deta hoon. Jab Sulaiman ne takht ko apne paas rakha hua dekha to kaha ke yeh mere parwardigar ka fazl hai taake mujhe aazmaye ke main shukr karta hoon ya kufran-e-nemat karta hoon aur jo shukr karta hai to apne hi faide ke liye shukr karta hai aur jo nashukri karta hai to mera parwardigar be-parwa (aur) karam karne wala hai
+S	سلیمان علیہ السلام کا خط	The letter of Sulaiman
+V	27:29	ملکہ نے کہا کہ دربار والو! میری طرف ایک نامہ گرامی ڈالا گیا ہے	Malika ne kaha ke darbar walo! Meri taraf aik nama girami dala gaya hai
+V	27:30	وہ سلیمان کی طرف سے ہے اور مضمون یہ ہے کہ شروع خدا کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے	Woh Sulaiman ki taraf se hai aur mazmoon yeh hai ke shuru Khuda ka naam le kar jo bara meharban nihayat reham wala hai
+V	27:31	(بعد اس کے یہ) کہ مجھے سرکشی نہ کرو اور مطیع ومنقاد ہو کر میرے پاس چلے آؤ	(Baad us ke yeh) ke mujhe sarkashi na karo aur muti o munqad ho kar mere paas chale aao
+S	شیشے کا محل	The palace of glass
+V	27:44	(پھر) اس سے کہا گیا کہ محل میں چلیے، جب اس نے اس (کے فرش) کو دیکھا تو اسے پانی کا حوض سمجھا اور (کپڑا اٹھا کر) اپنی پنڈلیاں کھول دیں۔ سلیمان نے کہا یہ ایسا محل ہے جس میں (نیچے بھی) شیشے جڑے ہوئے ہیں۔ وہ بول اٹھی کہ پروردگار میں اپنے آپ پر ظلم کرتی رہی تھی اور (اب) میں سلیمان کے ہاتھ پر خدائے رب العالمین پر ایمان لاتی ہوں	(Phir) us se kaha gaya ke mahal mein chaliye, jab us ne us (ke farsh) ko dekha to use paani ka hauz samjha aur (kapra utha kar) apni pindliyan khol dein. Sulaiman ne kaha yeh aisa mahal hai jis mein (neeche bhi) sheeshe jare hue hain. Woh bol uthi ke parwardigar main apne aap par zulm karti rahi thi aur (ab) main Sulaiman ke haath par Khuda-e-Rabb-ul-Aalameen par iman lati hoon
+S	عصا	The staff that held him
+V	34:14	پھر جب ہم نے ان کے لئے موت کا حکم صادر کیا تو کسی چیز سے ان کا مرنا معلوم نہ ہوا مگر گھن کے کیڑے سے جو ان کے عصا کو کھاتا رہا۔ جب عصا گر پڑا تب جنوں کو معلوم ہوا (اور کہنے لگے) کہ اگر وہ غیب جانتے ہوتے تو ذلت کی تکلیف میں نہ رہتے	Phir jab hum ne un ke liye maut ka hukm sadir kiya to kisi cheez se un ka marna maloom na hua magar ghun ke keere se jo un ke asa ko khata raha. Jab asa gir para tab jinnon ko maloom hua (aur kehne lage) ke agar woh ghaib jante hote to zillat ki takleef mein na rehte
+T	ilyas	حضرت الیاس علیہ السلام	Ilyas, peace be upon him	1	prophet
+S	اللہ کے رسول	A messenger of Allah
+V	37:123	اور الیاس بھی پیغمبروں میں سے تھے	Aur Ilyas bhi paighambaron mein se thay
+V	37:124	جب انہوں نے اپنی قوم سے کہا کہ تم ڈرتے کیوں نہیں؟	Jab unhon ne apni qaum se kaha ke tum darte kyun nahin?
+S	سب سے بہتر خالق	The best of creators
+V	37:125	کیا تم بعل کو پکارتے (اور اسے پوجتے) ہو اور سب سے بہتر پیدا کرنے والے کو چھوڑ دیتے ہو	Kya tum Baal ko pukarte (aur use poojhte) ho aur sab se behtar paida karne wale ko chhor dete ho
+V	37:126	(یعنی) خدا کو جو تمہارا اور تمہارے اگلے باپ دادا کا پروردگار ہے	(Yaani) Khuda ko jo tumhara aur tumhare agle baap dada ka parwardigar hai
+S	قوم کا انکار	The people refuse
+V	37:127	تو ان لوگوں نے ان کو جھٹلا دیا۔ سو وہ (دوزخ میں) حاضر کئے جائیں گے	To un logon ne un ko jhutla diya. So woh (dozakh mein) hazir kiye jayein ge
+V	37:128	ہاں خدا کے بندگان خاص (مبتلائے عذاب نہیں) ہوں گے	Haan Khuda ke bandgan-e-khaas (mubtala-e-azab nahin) hon ge
+S	اچھا ذکر باقی رہا	His good name remains
+V	37:129	اور ان کا ذکر (خیر) پچھلوں میں (باقی) چھوڑ دیا	Aur un ka zikr (khair) pichhlon mein (baqi) chhor diya
+V	37:130	کہ اِل یاسین پر سلام	Ke Il Yaseen par salam
+V	37:132	بےشک وہ ہمارے مومن بندوں میں سے تھے	Beshak woh hamare momin bandon mein se thay
+T	yunus	حضرت یونس علیہ السلام	Yunus, peace be upon him	2	prophet
+S	اللہ کے رسول	A messenger of Allah
+V	37:139	اور یونس بھی پیغمبروں میں سے تھے	Aur Yunus bhi paighambaron mein se thay
+S	بھری ہوئی کشتی	The laden ship
+V	37:140	جب بھاگ کر بھری ہوئی کشتی میں پہنچے	Jab bhaag kar bhari hui kashti mein pahunche
+S	قرعہ اندازی	The lots
+V	37:141	اس وقت قرعہ ڈالا تو انہوں نے زک اُٹھائی	Us waqt qura dala to unhon ne zak uthai
+S	مچھلی	The fish
+V	37:142	پھر مچھلی نے ان کو نگل لیا اور وہ (قابل) ملامت (کام) کرنے والے تھے	Phir machhli ne un ko nigal liya aur woh (qabil-e) malamat (kaam) karne wale thay
+S	اندھیروں میں پکار	A call in the darkness
+V	21:87	اور ذوالنون (کو یاد کرو) جب وہ (اپنی قوم سے ناراض ہو کر) غصے کی حالت میں چل دیئے اور خیال کیا کہ ہم ان پر قابو نہیں پاسکیں گے۔ آخر اندھیرے میں (خدا کو) پکارنے لگے کہ تیرے سوا کوئی معبود نہیں۔ تو پاک ہے (اور) بےشک میں قصوروار ہوں	Aur Zun-Noon (ko yaad karo) jab woh (apni qaum se naraz ho kar) ghusse ki halat mein chal diye aur khayal kiya ke hum un par qabu nahin pa sakenge. Aakhir andhere mein (Khuda ko) pukarne lage ke Tere siwa koi mabood nahin. Tu paak hai (aur) beshak main qasoorwar hoon
+S	دعا قبول ہوئی	His call was answered
+V	21:88	تو ہم نے ان کی دعا قبول کرلی اور ان کو غم سے نجات بخشی۔ اور ایمان والوں کو ہم اسی طرح نجات دیا کرتے ہیں	To hum ne un ki dua qabool kar li aur un ko gham se nijaat bakhshi. Aur iman walon ko hum isi tarah nijaat diya karte hain
+V	37:143	پھر اگر وہ (خدا کی) پاکی بیان نہ کرتے	Phir agar woh (Khuda ki) paki bayan na karte
+V	37:144	تو اس روز تک کہ لوگ دوبارہ زندہ کئے جائیں گے اسی کے پیٹ میں رہتے	To us roz tak ke log dobara zinda kiye jayenge usi ke pait mein rehte
+S	کھلا ساحل	The open shore
+V	37:145	پھر ہم نے ان کو جب کہ وہ بیمار تھے فراخ میدان میں ڈال دیا	Phir hum ne un ko jab ke woh beemar thay farakh maidan mein daal diya
+V	37:146	اور ان پر کدو کا درخت اُگایا	Aur un par kaddu ka darakht ugaya
+S	قوم ایمان لے آئی	His people believed
+V	37:147	اور ان کو لاکھ یا اس سے زیادہ (لوگوں) کی طرف (پیغمبر بنا کر) بھیجا	Aur un ko lakh ya us se zyada (logon) ki taraf (paighambar bana kar) bheja
+V	37:148	تو وہ ایمان لے آئے سو ہم بھی ان کو (دنیا میں) ایک وقت (مقرر) تک فائدے دیتے رہے	To woh iman le aaye so hum bhi un ko (dunya mein) aik waqt (muqarrar) tak faide dete rahe
+S	یہ دعا ہمارے لیے بھی ہے	This dua is for us too
+D	audio/x/day_mushkil_4.mp3	لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ	رسول اللہ ﷺ نے فرمایا: جو مسلمان بھی اس دعا کے ساتھ اللہ سے کچھ مانگے، اللہ اس کی دعا قبول فرماتا ہے۔	The Messenger of Allah ﷺ said: No Muslim ever calls upon Allah with this dua for anything without Allah answering him.	ترمذی ۳۵۰۵	Tirmidhi 3505
+T	zakariya	حضرت زکریا علیہ السلام	Zakariya, peace be upon him	1	prophet
+S	چپکے سے پکار	A quiet call
+V	19:3	جب انہوں نے اپنے پروردگار کو دبی آواز سے پکارا	Jab unhon ne apne parwardigar ko dabi awaz se pukara
+V	19:4	(اور) کہا کہ اے میرے پروردگار میری ہڈیاں بڑھاپے کے سبب کمزور ہوگئی ہیں اور سر (ہے کہ) بڑھاپے (کی وجہ سے) شعلہ مارنے لگا ہے اور اے میرے پروردگار میں تجھ سے مانگ کر کبھی محروم نہیں رہا	(Aur) kaha ke aye mere parwardigar meri haddiyan burhape ke sabab kamzor ho gayi hain aur sar (hai ke) burhape (ki wajah se) shola maarne laga hai aur aye mere parwardigar main tujh se maang kar kabhi mehroom nahin raha
+S	مریم علیہا السلام کا رزق	The provision of Maryam
+V	3:37	تو پروردگار نے اس کو پسندیدگی کے ساتھ قبول فرمایا اور اسے اچھی طرح پرورش کیا اور زکریا کو اس کا متکفل بنایا زکریا جب کبھی عبادت گاہ میں اس کے پاس جاتے تو اس کے پاس کھانا پاتے (یہ کیفیت دیکھ کر ایک دن مریم سے) پوچھنے لگے کہ مریم یہ کھانا تمہارے پاس کہاں سے آتا ہے وہ بولیں خدا کے ہاں سے (آتا ہے) بیشک خدا جسے چاہتا ہے بے شمار رزق دیتا ہے	To parwardigar ne us ko pasandeedgi ke sath qabool farmaya aur use achhi tarah parwarish kiya aur Zakariya ko us ka mutakaffil banaya Zakariya jab kabhi ibadat gah mein us ke paas jate to us ke paas khana paate (yeh kaifiyat dekh kar aik din Maryam se) poochne lage ke Maryam yeh khana tumhare paas kahan se aata hai woh bolin Khuda ke haan se (aata hai) beshak Khuda jise chahta hai be shumar rizq deta hai
+S	اولاد کی دعا	The dua for a child
+V	3:38	اس وقت زکریا نے اپنے پروردگار سے دعا کی (اور) کہا کہ پروردگار مجھے اپنی جناب سے اولاد صالح عطا فرما تو بے شک دعا سننے (اور قبول کرنے) والا ہے	Us waqt Zakariya ne apne parwardigar se dua ki (aur) kaha ke parwardigar mujhe apni janab se aulad-e-saleh ata farma, tu beshak dua sunne (aur qabool karne) wala hai
+V	21:89	اور زکریا (کو یاد کرو) جب انہوں نے اپنے پروردگار کو پکارا کہ پروردگار مجھے اکیلا نہ چھوڑ اور تو سب سے بہتر وارث ہے	Aur Zakariya (ko yaad karo) jab unhon ne apne parwardigar ko pukara ke parwardigar mujhe akela na chhor aur tu sab se behtar waris hai
+S	یحییٰ کی خوشخبری	The good news of Yahya
+V	19:7	اے زکریا ہم تم کو ایک لڑکے کی بشارت دیتے ہیں جس کا نام یحییٰ ہے۔ اس سے پہلے ہم نے اس نام کا کوئی شخص پیدا نہیں کیا	Aye Zakariya hum tum ko aik larke ki basharat dete hain jis ka naam Yahya hai. Us se pehle hum ne us naam ka koi shakhs paida nahin kiya
+S	نیکی میں جلدی	Quick to do good
+V	21:90	تو ہم نے ان کی پکار سن لی۔ اور ان کو یحییٰ بخشے اور ان کی بیوی کو اُن کے (حسن معاشرت کے) قابل بنادیا۔ یہ لوگ لپک لپک کر نیکیاں کرتے اور ہمیں امید سے پکارتے اور ہمارے آگے عاجزی کیا کرتے تھے	To hum ne un ki pukar sun li. Aur un ko Yahya bakhshe aur un ki biwi ko un ke (husn-e-muasharat ke) qabil bana diya. Yeh log lapak lapak kar nekiyan karte aur hamein umeed se pukarte aur hamare aage aajzi kiya karte thay
+S	صبح شام یاد کرو	Remember Him morning and evening
+V	19:11	پھر وہ (عبادت کے) حجرے سے نکل کر اپنی قوم کے پاس آئے تو ان سے اشارے سے کہا کہ صبح وشام (خدا کو) یاد کرتے رہو	Phir woh (ibadat ke) hujre se nikal kar apni qaum ke paas aaye to un se ishare se kaha ke subah o shaam (Khuda ko) yaad karte raho
+T	yahya	حضرت یحییٰ علیہ السلام	Yahya, peace be upon him	1	prophet
+S	کتاب کو مضبوطی سے تھامو	Hold the Book firmly
+V	19:12	اے یحییٰ (ہماری) کتاب کو زور سے پکڑے رہو۔ اور ہم نے ان کو لڑکپن میں دانائی عطا فرمائی تھی	Aye Yahya (hamari) kitab ko zor se pakre raho. Aur hum ne un ko larakpan mein danai ata farmai thi
+S	شفقت اور پاکیزگی	Tenderness and purity
+V	19:13	اور اپنے پاس شفقت اور پاکیزگی دی تھی۔ اور پرہیزگار تھے	Aur apne paas shafqat aur pakeezgi di thi. Aur parhezgar thay
+S	ماں باپ سے نیکی	Good to his parents
+V	19:14	اور ماں باپ کے ساتھ نیکی کرنے والے تھے اور سرکش اور نافرمان نہیں تھے	Aur maan baap ke sath neki karne wale thay aur sarkash aur nafarman nahin thay
+S	ان پر سلام	Peace upon him
+V	19:15	اور جس دن وہ پیدا ہوئے اور جس دن وفات پائیں گے اور جس دن زندہ کرکے اٹھائے جائیں گے۔ ان پر سلام اور رحمت (ہے)	Aur jis din woh paida hue aur jis din wafaat payein ge aur jis din zinda kar ke uthaye jayein ge. Un par salam aur rehmat (hai)
+T	isa	حضرت عیسیٰ علیہ السلام	Isa, peace be upon him	4	prophet
+S	پاک مریم	Maryam, the chosen
+V	3:42	اور جب فرشتوں نے (مریم سے) کہا کہ مریم! خدا نے تم کو برگزیدہ کیا ہے اور پاک بنایا ہے اور جہان کی عورتوں میں منتخب کیا ہے	Aur jab farishton ne (Maryam se) kaha ke Maryam! Khuda ne tum ko barguzida kiya hai aur paak banaya hai aur jahan ki auraton mein muntakhab kiya hai
+S	مشرق کی طرف	To a place in the east
+V	19:16	اور کتاب (قرآن) میں مریم کا بھی مذکور کرو، جب وہ اپنے لوگوں سے الگ ہو کر مشرق کی طرف چلی گئیں	Aur kitab (Quran) mein Maryam ka bhi mazkoor karo, jab woh apne logon se alag ho kar mashriq ki taraf chali gayin
+V	19:17	تو انہوں نے ان کی طرف سے پردہ کرلیا۔ (اس وقت) ہم نے ان کی طرف اپنا فرشتہ بھیجا۔ تو ان کے سامنے ٹھیک آدمی (کی شکل) بن گیا	To unhon ne un ki taraf se parda kar liya. (Us waqt) hum ne un ki taraf apna farishta bheja. To un ke samne theek aadmi (ki shakal) ban gaya
+S	فرشتے کی خوشخبری	The good news of the angel
+V	19:19	انہوں نے کہا کہ میں تو تمہارے پروردگار کا بھیجا ہوا (یعنی فرشتہ) ہوں (اور اس لئے آیا ہوں) کہ تمہیں پاکیزہ لڑکا بخشوں	Unhon ne kaha ke main to tumhare parwardigar ka bheja hua (yaani farishta) hoon (aur us liye aaya hoon) ke tumhein pakeeza larka bakhshoon
+S	کھجور اور چشمہ	The palm and the stream
+V	19:24	اس وقت ان کے نیچے کی جانب سے فرشتے نے ان کو آواز دی کہ غمناک نہ ہو تمہارے پروردگار نے تمہارے نیچے ایک چشمہ جاری کردیا ہے	Us waqt un ke neeche ki janib se farishte ne un ko awaz di ke ghamnak na ho tumhare parwardigar ne tumhare neeche aik chashma jari kar diya hai
+V	19:25	اور کھجور کے تنے کو پکڑ کر اپنی طرف ہلاؤ تم پر تازہ تازہ کھجوریں جھڑ پڑیں گی	Aur khajoor ke tane ko pakar kar apni taraf hilao tum par taza taza khajoorein jhar parein gi
+V	19:26	تو کھاؤ اور پیو اور آنکھیں ٹھنڈی کرو۔ اگر تم کسی آدمی کو دیکھو تو کہنا کہ میں نے خدا کے لئے روزے کی منت مانی تو آج میں کسی آدمی سے ہرگز کلام نہیں کروں گی	To khao aur piyo aur aankhein thandi karo. Agar tum kisi aadmi ko dekho to kehna ke main ne Khuda ke liye roze ki mannat maani to aaj main kisi aadmi se hargiz kalam nahin karoon gi
+S	بچے نے کہا	The child speaks
+V	19:30	بچے نے کہا کہ میں خدا کا بندہ ہوں اس نے مجھے کتاب دی ہے اور نبی بنایا ہے	Bache ne kaha ke main Khuda ka banda hoon us ne mujhe kitab di hai aur nabi banaya hai
+V	19:31	اور میں جہاں ہوں (اور جس حال میں ہوں) مجھے صاحب برکت کیا ہے اور جب تک زندہ ہوں مجھ کو نماز اور زکوٰة کا ارشاد فرمایا ہے	Aur main jahan hoon (aur jis haal mein hoon) mujhe sahib-e-barkat kiya hai aur jab tak zinda hoon mujh ko namaz aur zakat ka irshad farmaya hai
+S	اللہ کے حکم سے نشانیاں	Signs by the leave of Allah
+V	3:49	اور (عیسیٰ) بنی اسرائیل کی طرف پیغمبر (ہو کر جائیں گے اور کہیں گے) کہ میں تمہارے پروردگار کی طرف سے نشانی لے کر آیا ہوں وہ یہ کہ تمہارے سامنے مٹی کی مورت بشکل پرند بناتا ہوں پھر اس میں پھونک مارتا ہوں تو وہ خدا کے حکم سے (سچ مچ) جانور ہو جاتا ہے اور اندھے اور ابرص کو تندرست کر دیتا ہوں اور خدا کے حکم سے مردے میں جان ڈال دیتا ہوں اور جو کچھ تم کھا کر آتے ہو اور جو اپنے گھروں میں جمع کر رکھتے ہو سب تم کو بتا دیتا ہوں اگر تم صاحب ایمان ہو تو ان باتوں میں تمہارے لیے (قدرت خدا کی) نشانی ہے	Aur (Isa) Bani Israel ki taraf paighambar (ho kar jayein ge aur kahein ge) ke main tumhare parwardigar ki taraf se nishani le kar aaya hoon woh yeh ke tumhare samne mitti ki murat ba-shakl parind banata hoon phir us mein phoonk maarta hoon to woh Khuda ke hukm se (sach much) janwar ho jata hai aur andhe aur abras ko tandrust kar deta hoon aur Khuda ke hukm se murde mein jaan daal deta hoon aur jo kuch tum kha kar aate ho aur jo apne gharon mein jama kar rakhte ho sab tum ko bata deta hoon agar tum sahib-e-iman ho to un baaton mein tumhare liye (qudrat-e-Khuda ki) nishani hai
+S	آسمانی خوان	The table from heaven
+V	5:114	(تب) عیسیٰ بن مریم نے دعا کی کہ اے ہمارے پروردگار! ہم پر آسمان سے خوان نازل فرما کہ ہمارے لیے (وہ دن) عید قرار پائے یعنی ہمارے اگلوں اور پچھلوں (سب) کے لیے اور وہ تیری طرف سے نشانی ہو اور ہمیں رزق دے تو بہتر رزق دینے والا ہے	(Tab) Isa bin Maryam ne dua ki ke aye hamare parwardigar! Hum par aasman se khwan nazil farma ke hamare liye (woh din) Eid qarar paye yaani hamare aglon aur pichhlon (sab) ke liye aur woh teri taraf se nishani ho aur hamein rizq de, tu behtar rizq dene wala hai
+S	اللہ نے اپنی طرف اٹھا لیا	Allah raised him to Himself
+V	4:158	بلکہ خدا نے ان کو اپنی طرف اٹھا لیا۔ اور خدا غالب اور حکمت والا ہے	Balke Khuda ne un ko apni taraf utha liya. Aur Khuda ghalib aur hikmat wala hai
+S	سیدھا رستہ	The straight path
+V	19:36	اور بےشک خدا ہی میرا اور تمہارا پروردگار ہے تو اسی کی عبادت کرو۔ یہی سیدھا رستہ ہے	Aur beshak Khuda hi mera aur tumhara parwardigar hai to usi ki ibadat karo. Yehi seedha rasta hai
+T	muhammad	حضرت محمد ﷺ	Muhammad ﷺ	2	prophet
+S	یتیم کو جگہ دی	An orphan given shelter
+V	93:6	بھلا اس نے تمہیں یتیم پا کر جگہ نہیں دی؟ (بےشک دی)	Bhala us ne tumhein yateem pa kar jagah nahin di? (Beshak di)
+V	93:7	اور رستے سے ناواقف دیکھا تو رستہ دکھایا	Aur raste se na-waqif dekha to rasta dikhaya
+V	93:8	اور تنگ دست پایا تو غنی کر دیا	Aur tang dast paya to ghani kar diya
+S	غار حرا میں پہلی وحی	The first revelation, in Hira
+V	96:1	(اے محمدﷺ) اپنے پروردگار کا نام لے کر پڑھو جس نے (عالم کو) پیدا کیا	(Aye Muhammad ﷺ) apne parwardigar ka naam le kar parho jis ne (aalam ko) paida kiya
+V	96:2	جس نے انسان کو خون کی پھٹکی سے بنایا	Jis ne insaan ko khoon ki phutki se banaya
+V	96:3	پڑھو اور تمہارا پروردگار بڑا کریم ہے	Parho aur tumhara parwardigar bara kareem hai
+V	96:4	جس نے قلم کے ذریعے سے علم سکھایا	Jis ne qalam ke zariye se ilm sikhaya
+V	96:5	اور انسان کو وہ باتیں سکھائیں جس کا اس کو علم نہ تھا	Aur insaan ko woh baatein sikhayin jis ka us ko ilm na tha
+S	اٹھو اور خبردار کرو	Arise and warn
+V	74:1	اے (محمدﷺ) جو کپڑا لپیٹے پڑے ہو	Aye (Muhammad ﷺ) jo kapra lapete pare ho
+V	74:2	اُٹھو اور ہدایت کرو	Utho aur hidayat karo
+V	74:3	اور اپنے پروردگار کی بڑائی کرو	Aur apne parwardigar ki barai karo
+S	اسراء کی رات	The night journey
+V	17:1	وہ (ذات) پاک ہے جو ایک رات اپنے بندے کو مسجدالحرام یعنی (خانہٴ کعبہ) سے مسجد اقصیٰ (یعنی بیت المقدس) تک جس کے گردا گرد ہم نے برکتیں رکھی ہیں لے گیا تاکہ ہم اسے اپنی (قدرت کی) نشانیاں دکھائیں۔ بےشک وہ سننے والا (اور) دیکھنے والا ہے	Woh (zaat) paak hai jo aik raat apne bande ko Masjid-ul-Haram yaani (Khana-e-Kaaba) se Masjid-e-Aqsa (yaani Bait-ul-Muqaddas) tak jis ke girda gird hum ne barkatein rakhi hain le gaya taake hum use apni (qudrat ki) nishaniyan dikhayein. Beshak woh sunne wala (aur) dekhne wala hai
+S	غار ثور	The cave of Thawr
+V	9:40	اگر تم پیغمبر کی مدد نہ کرو گے تو خدا اُن کا مددگار ہے (وہ وقت تم کو یاد ہوگا) جب ان کو کافروں نے گھر سے نکال دیا۔ (اس وقت) دو (ہی ایسے شخص تھے جن) میں (ایک ابوبکرؓ تھے) اور دوسرے (خود رسول الله) جب وہ دونوں غار (ثور) میں تھے اس وقت پیغمبر اپنے رفیق کو تسلی دیتے تھے کہ غم نہ کرو خدا ہمارے ساتھ ہے۔ تو خدا نے ان پر تسکین نازل فرمائی اور ان کو ایسے لشکروں سے مدد دی جو تم کو نظر نہیں آتے تھے اور کافروں کی بات کو پست کر دیا۔ اور بات تو خدا ہی کی بلند ہے۔ اور خدا زبردست (اور) حکمت والا ہے	Agar tum paighambar ki madad na karo ge to Khuda un ka madadgar hai (woh waqt tum ko yaad hoga) jab un ko kafiron ne ghar se nikal diya. (Us waqt) do (hi aise shakhs thay jin) mein (aik Abu Bakr thay) aur doosre (khud Rasool Allah) jab woh dono ghaar (Saur) mein thay us waqt paighambar apne rafeeq ko tasalli dete thay ke gham na karo Khuda hamare sath hai. To Khuda ne un par taskeen nazil farmai aur un ko aise lashkaron se madad di jo tum ko nazar nahin aate thay aur kafiron ki baat ko past kar diya. Aur baat to Khuda hi ki buland hai. Aur Khuda zabardast (aur) hikmat wala hai
+S	اللہ کی مدد اور فتح	The help of Allah and the victory
+V	110:1	جب خدا کی مدد آ پہنچی اور فتح (حاصل ہو گئی)	Jab Khuda ki madad aa pahunchi aur fatah (hasil ho gayi)
+V	110:2	اور تم نے دیکھ لیا کہ لوگ غول کے غول خدا کے دین میں داخل ہو رہے ہیں	Aur tum ne dekh liya ke log ghol ke ghol Khuda ke deen mein dakhil ho rahe hain
+V	110:3	تو اپنے پروردگار کی تعریف کے ساتھ تسبیح کرو اور اس سے مغفرت مانگو، بے شک وہ معاف کرنے والا ہے	To apne parwardigar ki tareef ke sath tasbeeh karo aur us se maghfirat maango, beshak woh maaf karne wala hai
+S	ذکر بلند کیا	His name is raised high
+V	94:4	اور تمہارا ذکر بلند کیا	Aur tumhara zikr buland kiya
+S	تمام جہانوں کے لیے رحمت	A mercy to all the worlds
+V	21:107	اور (اے محمدﷺ) ہم نے تم کو تمام جہان کے لئے رحمت (بنا کر) بھیجا ہے	Aur (aye Muhammad ﷺ) hum ne tum ko tamam jahan ke liye rehmat (bana kar) bheja hai
+S	بہترین نمونہ	The best example
+V	33:21	تم کو پیغمبر خدا کی پیروی (کرنی) بہتر ہے (یعنی) اس شخص کو جسے خدا (سے ملنے) اور روز قیامت (کے آنے) کی اُمید ہو اور وہ خدا کا ذکر کثرت سے کرتا ہو	Tum ko paighambar-e-Khuda ki pairwi (karni) behtar hai (yaani) us shakhs ko jise Khuda (se milne) aur roz-e-qayamat (ke aane) ki umeed ho aur woh Khuda ka zikr kasrat se karta ho
+T	feel	اصحابِ فیل	The People of the Elephant	1	event
+S	ہاتھیوں والا لشکر	The army of the elephant
+V	105:1	کیا تم نے نہیں دیکھا کہ تمہارے پروردگار نے ہاتھی والوں کے ساتھ کیا کیا	Kya tum ne nahin dekha ke tumhare parwardigar ne haathi walon ke sath kya kiya
+S	چال ناکام ہو گئی	Their plan fails
+V	105:2	کیا ان کا داؤں غلط نہیں کیا؟ (گیا)	Kya un ka daon ghalat nahin kiya? (gaya)
+S	پرندوں کے جھنڈ	Birds in flocks
+V	105:3	اور ان پر جھلڑ کے جھلڑ جانور بھیجے	Aur un par jhallar ke jhallar janwar bheje
+S	کنکریاں	Stones of hard clay
+V	105:4	جو ان پر کھنگر کی پتھریاں پھینکتے تھے	Jo un par khangar ki pathriyan phenkte thay
+S	کھایا ہوا بھس	Like eaten straw
+V	105:5	تو ان کو ایسا کر دیا جیسے کھایا ہوا بھس	To un ko aisa kar diya jaise khaya hua bhus
+S	اس گھر کا رب	The Lord of this House
+V	106:3	لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں	Logon ko chahiye ke (is nemat ke shukr mein) is ghar ke malik ki ibadat karein
+V	106:4	جس نے ان کو بھوک میں کھانا کھلایا اور خوف سے امن بخشا	Jis ne un ko bhook mein khana khilaya aur khauf se aman bakhsha
+T	kahf	اصحابِ کہف	The People of the Cave	3	event
+S	غار والے	The people of the cave
+V	18:9	کیا تم خیال کرتے ہو کہ غار اور لوح والے ہمارے نشانیوں میں سے عجیب تھے	Kya tum khayal karte ho ke ghaar aur lauh wale hamare nishaniyon mein se ajeeb thay
+S	ایمان والے جوان	The young believers
+V	18:13	ہم اُن کے حالات تم سے صحیح صحیح بیان کرتے ہیں۔ وہ کئی جوان تھے جو اپنے پروردگار پر ایمان لائے تھے اور ہم نے ان کو اور زیادہ ہدایت دی تھی	Hum un ke halaat tum se sahih sahih bayan karte hain. Woh kai jawan thay jo apne parwardigar par iman laye thay aur hum ne un ko aur zyada hidayat di thi
+S	غار میں پناہ	Refuge in the cave
+V	18:10	جب وہ جوان غار میں جا رہے تو کہنے لگے کہ اے ہمارے پروردگار ہم پر اپنے ہاں سے رحمت نازل فرما۔ اور ہمارے کام میں درستی (کے سامان) مہیا کر	Jab woh jawan ghaar mein ja rahe to kehne lage ke aye hamare parwardigar hum par apne haan se rehmat nazil farma. Aur hamare kaam mein durusti (ke saman) muhayya kar
+S	لمبی نیند	The long sleep
+V	18:11	تو ہم نے غار میں کئی سال تک ان کے کانوں پر (نیند کا) پردہ ڈالے (یعنی ان کو سلائے) رکھا	To hum ne ghaar mein kai saal tak un ke kanon par (neend ka) parda dale (yaani un ko sulaye) rakha
+S	سورج کی نشانی	The sign of the sun
+V	18:17	اور جب سورج نکلے تو تم دیکھو کہ (دھوپ) ان کے غار سے داہنی طرف سمٹ جائے اور جب غروب ہو تو ان سے بائیں طرف کترا جائے اور وہ اس کے میدان میں تھے۔ یہ خدا کی نشانیوں میں سے ہیں۔ جس کو خدا ہدایت دے وہ ہدایت یاب ہے اور جس کو گمراہ کرے تو تم اس کے لئے کوئی دوست راہ بتانے والا نہ پاؤ گے	Aur jab sooraj nikle to tum dekho ke (dhoop) un ke ghaar se dahni taraf simat jaye aur jab ghuroob ho to un se bayin taraf katra jaye aur woh us ke maidan mein thay. Yeh Khuda ki nishaniyon mein se hain. Jis ko Khuda hidayat de woh hidayat yab hai aur jis ko gumrah kare to tum us ke liye koi dost raah batane wala na paoge
+S	جاگنا	The awakening
+V	18:12	پھر ان کو جگا اُٹھایا تاکہ معلوم کریں کہ جتنی مدت وہ (غار میں) رہے دونوں جماعتوں میں سے اس کی مقدار کس کو خوب یاد ہے	Phir un ko jaga uthaya taake maloom karein ke jitni muddat woh (ghaar mein) rahe dono jamaaton mein se us ki miqdar kis ko khoob yaad hai
+S	تین سو نو سال	Three hundred and nine years
+V	18:25	اور اصحاب کہف اپنے غار میں نو اوپر تین سو سال رہے	Aur Ashab-e-Kahf apne ghaar mein nau upar teen sau saal rahe
+T	bagh	باغ والے	The Owners of the Garden	1	event
+S	باغ	The garden
+V	68:17	ہم نے ان لوگوں کی اسی طرح آزمائش کی ہے جس طرح باغ والوں کی آزمائش کی تھی۔ جب انہوں نے قسمیں کھا کھا کر کہا کہ صبح ہوتے ہوتے ہم اس کا میوہ توڑ لیں گے	Hum ne un logon ki isi tarah azmaish ki hai jis tarah bagh walon ki azmaish ki thi. Jab unhon ne qasmein kha kha kar kaha ke subah hote hote hum is ka mewa tor lenge
+V	68:18	اور انشاء الله نہ کہا	Aur in sha Allah na kaha
+S	رات کی آفت	What came at night
+V	68:19	سو وہ ابھی سو ہی رہے تھے کہ تمہارے پروردگار کی طرف سے (راتوں رات) اس پر ایک آفت پھر گئی	So woh abhi so hi rahe thay ke tumhare parwardigar ki taraf se (raaton raat) us par aik aafat phir gayi
+V	68:20	تو وہ ایسا ہوگیا جیسے کٹی ہوئی کھیتی	To woh aisa ho gaya jaise kati hui kheti
+S	صبح سویرے	Early in the morning
+V	68:21	جب صبح ہوئی تو وہ لوگ ایک دوسرے کو پکارنے لگے	Jab subah hui to woh log aik doosre ko pukarne lage
+V	68:22	اگر تم کو کاٹنا ہے تو اپنی کھیتی پر سویرے ہی جا پہنچو	Agar tum ko kaatna hai to apni kheti par sawere hi ja pahuncho
+V	68:23	تو وہ چل پڑے اور آپس میں چپکے چپکے کہتے جاتے تھے	To woh chal pare aur aapas mein chupke chupke kehte jate thay
+V	68:24	آج یہاں تمہارے پاس کوئی فقیر نہ آنے پائے	Aaj yahan tumhare paas koi faqeer na aane paye
+S	اجڑا ہوا باغ	The ruined garden
+V	68:26	جب باغ کو دیکھا تو (ویران) کہنے لگے کہ ہم رستہ بھول گئے ہیں	Jab bagh ko dekha to (veeran) kehne lage ke hum rasta bhool gaye hain
+V	68:27	نہیں بلکہ ہم (برگشتہ نصیب) بےنصیب ہیں	Nahin balke hum (bargashta naseeb) be-naseeb hain
+S	اپنی غلطی کا اقرار	They admit their wrong
+V	68:28	ایک جو اُن میں فرزانہ تھا بولا کہ کیا میں نے تم سے نہیں کہا تھا کہ تم تسبیح کیوں نہیں کرتے؟	Aik jo un mein farzana tha bola ke kya main ne tum se nahin kaha tha ke tum tasbeeh kyun nahin karte?
+V	68:29	(تب) وہ کہنے لگے کہ ہمارا پروردگار پاک ہے بےشک ہم ہی قصوروار تھے	(Tab) woh kehne lage ke hamara parwardigar paak hai beshak hum hi qasoorwar thay
+S	نئی امید	A new hope
+V	68:31	کہنے لگے ہائے شامت ہم ہی حد سے بڑھ گئے تھے	Kehne lage haye shamat hum hi had se barh gaye thay
+V	68:32	امید ہے کہ ہمارا پروردگار اس کے بدلے میں ہمیں اس سے بہتر باغ عنایت کرے ہم اپنے پروردگار کی طرف سے رجوع لاتے ہیں	Umeed hai ke hamara parwardigar is ke badle mein hamein is se behtar bagh inayat kare hum apne parwardigar ki taraf se ruju laate hain
+T	khandaq	خندق والے	The People of the Trench	1	event
+S	آگ کی خندق	The trench of fire
+V	85:4	کہ خندقوں (کے کھودنے) والے ہلاک کر دیئے گئے	Ke khandaqon (ke khodne) wale halaak kar diye gaye
+V	85:5	(یعنی) آگ (کی خندقیں) جس میں ایندھن (جھونک رکھا) تھا	(Yaani) aag (ki khandaqein) jis mein eendhan (jhonk rakha) tha
+S	دیکھنے والے	Those who watched
+V	85:6	جب کہ وہ ان (کے کناروں) پر بیٹھے ہوئے تھے	Jab ke woh un (ke kinaron) par baithe hue thay
+V	85:7	اور جو (سختیاں) اہل ایمان پر کر رہے تھے ان کو سامنے دیکھ رہے تھے	Aur jo (sakhtiyan) ahl-e-iman par kar rahe thay un ko samne dekh rahe thay
+S	ایمان والوں کا قصور	Their only fault
+V	85:8	ان کو مومنوں کی یہی بات بری لگتی تھی کہ وہ خدا پر ایمان لائے ہوئے تھے جو غالب (اور) قابل ستائش ہے	Un ko mominon ki yehi baat buri lagti thi ke woh Khuda par iman laye hue thay jo ghalib (aur) qabil-e-sitaish hai
+S	آسمانوں اور زمین کا مالک	Lord of the heavens and the earth
+V	85:9	وہی جس کی آسمانوں اور زمین میں بادشاہت ہے۔ اور خدا ہر چیز سے واقف ہے	Wohi jis ki aasmanon aur zameen mein badshahat hai. Aur Khuda har cheez se waqif hai
+S	بڑی کامیابی	The great success
+V	85:11	(اور) جو لوگ ایمان لائے اور نیک کام کرتے رہے ان کے لئے باغات ہیں جن کے نیچے نہریں بہہ رہی ہیں۔ یہ ہی بڑی کامیابی ہے	(Aur) jo log iman laye aur nek kaam karte rahe un ke liye baghaat hain jin ke neeche nehrein beh rahi hain. Yeh hi bari kamyabi hai
+T	luqman	حضرت لقمان کی نصیحتیں	The advice of Luqman	1	event
+S	حکمت اور شکر	Wisdom and gratitude
+V	31:12	اور ہم نے لقمان کو دانائی بخشی۔ کہ خدا کا شکر کرو۔ اور جو شخص شکر کرتا ہے تو اپنے ہی فائدے کے لئے شکر کرتا ہے۔ اور جو ناشکری کرتا ہے تو خدا بھی بےپروا اور سزاوار حمد (وثنا) ہے	Aur hum ne Luqman ko danai bakhshi. Ke Khuda ka shukr karo. Aur jo shakhs shukr karta hai to apne hi faide ke liye shukr karta hai. Aur jo nashukri karta hai to Khuda bhi be-parwa aur sazawar-e-hamd (o sana) hai
+S	شرک نہ کرنا	Do not join others with Allah
+V	31:13	اور (اُس وقت کو یاد کرو) جب لقمان نے اپنے بیٹے کو نصیحت کرتے ہوئے کہا کہ بیٹا خدا کے ساتھ شرک نہ کرنا۔ شرک تو بڑا (بھاری) ظلم ہے	Aur (us waqt ko yaad karo) jab Luqman ne apne bete ko naseehat karte hue kaha ke beta Khuda ke sath shirk na karna. Shirk to bara (bhari) zulm hai
+S	ماں باپ کا حق	The right of parents
+V	31:14	اور ہم نے انسان کو جسے اُس کی ماں تکلیف پر تکلیف سہہ کر پیٹ میں اُٹھائے رکھتی ہے (پھر اس کو دودھ پلاتی ہے) اور (آخرکار) دو برس میں اس کا دودھ چھڑانا ہوتا ہے (اپنے نیز) اس کے ماں باپ کے بارے میں تاکید کی ہے کہ میرا بھی شکر کرتا رہ اور اپنے ماں باپ کا بھی (کہ تم کو) میری ہی طرف لوٹ کر آنا ہے	Aur hum ne insaan ko jise us ki maan takleef par takleef seh kar pait mein uthaye rakhti hai (phir us ko doodh pilati hai) aur (aakhirkar) do baras mein us ka doodh chhurana hota hai (apne neiz) us ke maan baap ke bare mein takeed ki hai ke mera bhi shukr karta reh aur apne maan baap ka bhi (ke tum ko) meri hi taraf laut kar aana hai
+S	رائی کے دانے کے برابر	The weight of a mustard seed
+V	31:16	(لقمان نے یہ بھی کہا کہ) بیٹا اگر کوئی عمل (بالفرض) رائی کے دانے کے برابر بھی (چھوٹا) ہو اور ہو بھی کسی پتھر کے اندر یا آسمانوں میں (مخفی ہو) یا زمین میں۔ خدا اُس کو قیامت کے دن لاموجود کرے گا۔ کچھ شک نہیں کہ خدا باریک بین (اور) خبردار ہے	(Luqman ne yeh bhi kaha ke) beta agar koi amal (bil-farz) rai ke dane ke barabar bhi (chhota) ho aur ho bhi kisi patthar ke andar ya aasmanon mein (makhfi ho) ya zameen mein. Khuda us ko qayamat ke din la maujood kare ga. Kuch shak nahin ke Khuda bareek been (aur) khabardar hai
+S	نماز اور صبر	Prayer and patience
+V	31:17	بیٹا نماز کی پابندی رکھنا اور (لوگوں کو) اچھے کاموں کے کرنے کا امر اور بری باتوں سے منع کرتے رہنا اور جو مصیبت تجھ پر واقع ہو اس پر صبر کرنا۔ بیشک یہ بڑی ہمت کے کام ہیں	Beta namaz ki pabandi rakhna aur (logon ko) achhe kaamon ke karne ka amr aur buri baaton se mana karte rehna aur jo museebat tujh par waqe ho us par sabr karna. Beshak yeh bari himmat ke kaam hain
+S	تکبر نہ کرنا	Do not be proud
+V	31:18	اور (ازراہ غرور) لوگوں سے گال نہ پھلانا اور زمین میں اکڑ کر نہ چلنا۔ کہ خدا کسی اترانے والے خود پسند کو پسند نہیں کرتا	Aur (az raah-e-ghuroor-e) logon se gaal na phulana aur zameen mein akar kar na chalna. Ke Khuda kisi itrane wale khud pasand ko pasand nahin karta
+S	آواز نیچی رکھنا	Lower your voice
+V	31:19	اور اپنی چال میں اعتدال کئے رہنا اور (بولتے وقت) آواز نیچی رکھنا کیونکہ (اُونچی آواز گدھوں کی ہے اور کچھ شک نہیں کہ) سب آوازوں سے بُری آواز گدھوں کی ہے	Aur apni chaal mein etidal kiye rehna aur (bolte waqt) awaz neechi rakhna kyunke (oonchi awaz gadhon ki hai aur kuch shak nahin ke) sab awazon se buri awaz gadhon ki hai
+T	qarnain	ذوالقرنین	Dhul-Qarnayn	4	event
+S	زمین میں اقتدار	Power in the land
+V	18:84	ہم نے اس کو زمین میں بڑی دسترس دی تھی اور ہر طرح کا سامان عطا کیا تھا	Hum ne us ko zameen mein bari dastaras di thi aur har tarah ka saman ata kiya tha
+S	مغرب کا سفر	The journey to the west
+V	18:86	یہاں تک کہ جب سورج کے غروب ہونے کی جگہ پہنچا تو اسے ایسا پایا کہ ایک کیچڑ کی ندی میں ڈوب رہا ہے اور اس (ندی) کے پاس ایک قوم دیکھی۔ ہم نے کہا ذوالقرنین! تم ان کو خواہ تکلیف دو خواہ ان (کے بارے) میں بھلائی اختیار کرو (دونوں باتوں میں تم کو قدرت ہے)	Yahan tak ke jab sooraj ke ghuroob hone ki jagah pahuncha to use aisa paya ke aik keechar ki nadi mein doob raha hai aur us (nadi) ke paas aik qaum dekhi. Hum ne kaha Zul-Qarnain! Tum un ko khwah takleef do khwah un (ke bare) mein bhalai ikhtiyar karo (dono baaton mein tum ko qudrat hai)
+S	مشرق کا سفر	The journey to the east
+V	18:90	یہاں تک کہ سورج کے طلوع ہونے کے مقام پر پہنچا تو دیکھا کہ وہ ایسے لوگوں پر طلوع کرتا ہے جن کے لئے ہم نے سورج کے اس طرف کوئی اوٹ نہیں بنائی تھی	Yahan tak ke sooraj ke tuloo hone ke maqam par pahuncha to dekha ke woh aise logon par tuloo karta hai jin ke liye hum ne sooraj ke us taraf koi ot nahin banayi thi
+S	یاجوج اور ماجوج	Yajuj and Majuj
+V	18:93	یہاں تک کہ دو دیواروں کے درمیان پہنچا تو دیکھا کہ ان کے اس طرف کچھ لوگ ہیں کہ بات کو سمجھ نہیں سکتے	Yahan tak ke do deewaron ke darmiyan pahuncha to dekha ke un ke us taraf kuch log hain ke baat ko samajh nahin sakte
+V	18:94	ان لوگوں نے کہا ذوالقرنین! یاجوج اور ماجوج زمین میں فساد کرتے رہتے ہیں بھلا ہم آپ کے لئے خرچ (کا انتظام) کردیں کہ آپ ہمارے اور ان کے درمیان ایک دیوار کھینچ دیں	Un logon ne kaha Zul-Qarnain! Yajooj aur Majooj zameen mein fasad karte rehte hain bhala hum aap ke liye kharch (ka intizam) kar dein ke aap hamare aur un ke darmiyan aik deewar kheench dein
+S	لوہے کی دیوار	The wall of iron
+V	18:95	ذوالقرنین نے کہا کہ خرچ کا جو مقدور خدا نے مجھے بخشا ہے وہ بہت اچھا ہے۔ تم مجھے قوت (بازو) سے مدد دو۔ میں تمہارے اور ان کے درمیان ایک مضبوط اوٹ بنا دوں گا	Zul-Qarnain ne kaha ke kharch ka jo maqdoor Khuda ne mujhe bakhsha hai woh bohat achha hai. Tum mujhe quwwat (bazu) se madad do. Main tumhare aur un ke darmiyan aik mazboot ot bana doon ga
+V	18:96	تو تم لوہے کے (بڑے بڑے) تختے لاؤ (چنانچہ کام جاری کردیا گیا) یہاں تک کہ جب اس نے دونوں پہاڑوں کے درمیان (کا حصہ) برابر کر دیا۔ اور کہا کہ (اب اسے) دھونکو۔ یہاں تک کہ جب اس کو (دھونک دھونک) کر آگ کر دیا تو کہا کہ (اب) میرے پاس تانبہ لاؤ اس پر پگھلا کر ڈال دوں	To tum lohe ke (bare bare) takhte lao (chunanche kaam jari kar diya gaya) yahan tak ke jab us ne dono paharon ke darmiyan (ka hissa) barabar kar diya. Aur kaha ke (ab use) dhaunko. Yahan tak ke jab us ko (dhaunk dhaunk) kar aag kar diya to kaha ke (ab) mere paas tanba lao us par pighla kar daal doon
+S	میرے رب کی مہربانی	A mercy from my Lord
+V	18:97	پھر ان میں یہ قدرت نہ رہی کہ اس پر چڑھ سکیں اور نہ یہ طاقت رہی کہ اس میں نقب لگا سکیں	Phir un mein yeh qudrat na rahi ke us par charh sakein aur na yeh taqat rahi ke us mein naqab laga sakein
+V	18:98	بولا کہ یہ میرے پروردگار کی مہربانی ہے۔ جب میرے پروردگار کا وعدہ آپہنچے گا تو اس کو (ڈھا کر) ہموار کردے گا اور میرے پروردگار کا وعدہ سچا ہے	Bola ke yeh mere parwardigar ki meharbani hai. Jab mere parwardigar ka wada aa pahunche ga to us ko (dha kar) hamwar kar de ga aur mere parwardigar ka wada sacha hai
+T	qarun	قارون کا خزانہ	The treasure of Qarun	1	event
+S	خزانوں کی چابیاں	The keys of his treasures
+V	28:76	قارون موسٰی کی قوم میں سے تھا اور ان پر تعدّی کرتا تھا۔ اور ہم نے اس کو اتنے خزانے دیئے تھے کہ اُن کی کنجیاں ایک طاقتور جماعت کو اُٹھانی مشکل ہوتیں جب اس سے اس کی قوم نے کہا کہ اترائیے مت۔ کہ خدا اترانے والوں کو پسند نہیں کرتا	Qaroon Musa ki qaum mein se tha aur un par taaddi karta tha. Aur hum ne us ko itne khazane diye thay ke un ki kunjiyan aik taqatwar jamaat ko uthani mushkil hotin jab us se us ki qaum ne kaha ke itraiye mat. Ke Khuda itrane walon ko pasand nahin karta
+S	قوم کی نصیحت	The advice of his people
+V	28:77	اور جو (مال) تم کو خدا نے عطا فرمایا ہے اس سے آخرت کی بھلائی طلب کیجئے اور دنیا سے اپنا حصہ نہ بھلائیے اور جیسی خدا نے تم سے بھلائی کی ہے (ویسی) تم بھی (لوگوں سے) بھلائی کرو۔ اور ملک میں طالب فساد نہ ہو۔ کیونکہ خدا فساد کرنے والوں کو دوست نہیں رکھتا	Aur jo (maal) tum ko Khuda ne ata farmaya hai us se aakhirat ki bhalai talab kijiye aur dunya se apna hissa na bhulaiye aur jaisi Khuda ne tum se bhalai ki hai (waisi) tum bhi (logon se) bhalai karo. Aur mulk mein talib-e-fasad na ho. Kyunke Khuda fasad karne walon ko dost nahin rakhta
+S	غرور کا جواب	His proud answer
+V	28:78	بولا کہ یہ (مال) مجھے میری دانش (کے زور) سے ملا ہے کیا اس کو معلوم نہیں کہ خدا نے اس سے پہلے بہت سی اُمتیں جو اس سے قوت میں بڑھ کر اور جمعیت میں بیشتر تھیں ہلاک کر ڈالی ہیں۔ اور گنہگاروں سے اُن کے گناہوں کے بارے میں پوچھا نہیں جائے گا	Bola ke yeh (maal) mujhe meri danish (ke zor) se mila hai kya us ko maloom nahin ke Khuda ne us se pehle bohat si ummatein jo us se quwwat mein barh kar aur jamiyat mein beshtar thin halaak kar daali hain. Aur gunahgaron se un ke gunahon ke bare mein poocha nahin jaye ga
+S	علم والوں کی بات	What the wise said
+V	28:79	تو (ایک روز) قارون (بڑی) آرائش (اور ٹھاٹھ) سے اپنی قوم کے سامنے نکلا۔ جو لوگ دنیا کی زندگی کے طالب تھے کہنے لگے کہ جیسا (مال ومتاع) قارون کو ملا ہے کاش ایسا ہی ہمیں بھی ملے۔ وہ تو بڑا ہی صاحب نصیب ہے	To (aik roz) Qaroon (bari) aaraish (aur thaat) se apni qaum ke samne nikla. Jo log dunya ki zindagi ke talib thay kehne lage ke jaisa (maal o mataa) Qaroon ko mila hai kaash aisa hi hamein bhi mile. Woh to bara hi sahib-e-naseeb hai
+V	28:80	اور جن لوگوں کو علم دیا گیا تھا وہ کہنے لگے کہ تم پر افسوس۔ مومنوں اور نیکوکاروں کے لئے (جو) ثواب خدا (کے ہاں تیار ہے وہ) کہیں بہتر ہے اور وہ صرف صبر کرنے والوں ہی کو ملے گا	Aur jin logon ko ilm diya gaya tha woh kehne lage ke tum par afsos. Mominon aur nekokaron ke liye (jo) sawab Khuda (ke haan tayyar hai woh) kahin behtar hai aur woh sirf sabr karne walon hi ko mile ga
+S	زمین نے نگل لیا	The earth swallowed him
+V	28:81	پس ہم نے قارون کو اور اس کے گھر کو زمین میں دھنسا دیا تو خدا کے سوا کوئی جماعت اس کی مددگار نہ ہوسکی۔ اور نہ وہ بدلہ لے سکا	Pas hum ne Qaroon ko aur us ke ghar ko zameen mein dhansa diya to Khuda ke siwa koi jamaat us ki madadgar na ho saki. Aur na woh badla le saka
+S	آخرت کا گھر	The home of the hereafter
+V	28:83	وہ (جو) آخرت کا گھر (ہے) ہم نے اُسے اُن لوگوں کے لئے (تیار) کر رکھا ہے جو ملک میں ظلم اور فساد کا ارادہ نہیں رکھتے اور انجام (نیک) تو پرہیزگاروں ہی کا ہے	Woh (jo) aakhirat ka ghar (hai) hum ne use un logon ke liye (tayyar) kar rakha hai jo mulk mein zulm aur fasad ka irada nahin rakhte aur anjam (nek) to parhezgaron hi ka hai
+file	lessons.tsv	238
+# T id urdu english | G group: urdu english | S lesson: urdu english picture | V surah:ayah urdu roman (Fateh Muhammad Jalandhari, as the recording reads it) | H id in hadith.tsv | L what to do today: urdu english
+T	sabaq	زندگی کے سبق	Life Lessons
+G	اللہ سے تعلق	Closer to Allah
+S	خلوصِ نیت	Sincerity	lamp
+V	39:2	(اے پیغمبر) ہم نے یہ کتاب تمہاری طرف سچائی کے ساتھ نازل کی ہے تو خدا کی عبادت کرو (یعنی) اس کی عبادت کو (شرک سے) خالص کرکے	(Aye paighambar) hum ne yeh kitab tumhari taraf sachai ke sath nazil ki hai to Khuda ki ibadat karo (yaani) us ki ibadat ko (shirk se) khalis kar ke
+H	bu1
+L	آج ایک نیکی ایسی کریں جس کا کسی کو نہ بتائیں۔	Do one good deed today and tell no one about it.
+S	صبر	Patience	tree
+V	2:153	اے ایمان والو صبر اور نماز سے مدد لیا کرو بےشک خدا صبر کرنے والوں کے ساتھ ہے	Aye iman walo sabr aur namaz se madad liya karo beshak Khuda sabr karne walon ke sath hai
+H	bu1469
+L	جب دل گھبرائے تو پہلے خاموش ہوں، پھر دو رکعت نماز پڑھ کر اللہ سے مدد مانگیں۔	When you are troubled, stay silent first, then pray two rak'ahs and ask Allah for help.
+S	شکر	Gratitude	wheat
+V	93:11	اور اپنے پروردگار کی نعمتوں کا بیان کرتے رہنا	Aur apne parwardigar ki nematon ka bayan karte rehna
+H	mu7428
+L	سونے سے پہلے آج کی تین نعمتیں گنیں اور الحمد للہ کہیں۔	Before you sleep, count three blessings of today and say Alhamdulillah.
+S	اللہ کا ذکر	Remembering Allah	sea
+V	2:152	سو تم مجھے یاد کرو۔ میں تمہیں یاد کیا کروں گا۔ اور میرے احسان مانتے رہنا اور ناشکری نہ کرنا	So tum mujhe yaad karo. Main tumhein yaad kiya karunga. Aur mere ehsan maante rehna aur nashukri na karna
+H	bu7563
+L	آج چلتے پھرتے یہی دو کلمے پڑھتے رہیں۔	Keep saying these two phrases today as you go about.
+S	اللہ پر بھروسا	Trust in Allah	nest
+V	33:3	اور خدا پر بھروسہ رکھنا۔ اور خدا ہی کارساز کافی ہے	Aur Khuda par bharosa rakhna. Aur Khuda hi karsaz kafi hai
+H	bu6472
+L	اپنی کوشش پوری کریں، پھر نتیجہ اللہ کے سپرد کر دیں۔	Make your full effort, then leave the result to Allah.
+S	توبہ اور امید	Repentance and hope	rain
+V	39:53	(اے پیغمبر میری طرف سے لوگوں کو) کہہ دو کہ اے میرے بندو جنہوں نے اپنی جانوں پر زیادتی کی ہے خدا کی رحمت سے ناامید نہ ہونا۔ خدا تو سب گناہوں کو بخش دیتا ہے۔ (اور) وہ تو بخشنے والا مہربان ہے	(Aye paighambar meri taraf se logon ko) keh do ke aye mere bando jinhon ne apni janon par zyadti ki hai Khuda ki rehmat se na-umeed na hona. Khuda to sab gunahon ko bakhsh deta hai. (Aur) woh to bakhshne wala meherban hai
+H	bu6309
+L	ابھی سچے دل سے استغفر اللہ کہیں، اور اس گناہ سے رکنے کا ارادہ کریں۔	Say Astaghfirullah sincerely now, and decide to stay away from that sin.
+S	دعا	Dua	stars
+V	2:186	اور (اے پیغمبر) جب تم سے میرے بندے میرے بارے میں دریافت کریں تو (کہہ دو کہ) میں تو (تمہارے) پاس ہوں جب کوئی پکارنے والا مجھے پکارتا ہے تو میں اس کی دعا قبول کرتا ہوں تو ان کو چاہیئے کہ میرے حکموں کو مانیں اور مجھ پر ایمان لائیں تاکہ نیک رستہ پائیں	Aur (aye paighambar) jab tum se mere bande mere bare mein daryaft karein to (keh do ke) main to (tumhare) paas hoon. Jab koi pukarne wala mujhe pukarta hai to main us ki dua qabool karta hoon to un ko chahiye ke mere hukmon ko manein aur mujh par iman layein taake nek rasta payein
+H	ti3381
+L	آج ہاتھ اٹھا کر اپنی زبان میں اللہ سے مانگیں۔	Raise your hands today and ask Allah in your own words.
+G	اپنی زندگی	Your own life
+S	مشکل کے بعد آسانی	Ease after hardship	path
+V	94:5	ہاں ہاں مشکل کے ساتھ آسانی بھی ہے	Haan haan mushkil ke sath asani bhi hai
+V	94:6	(اور) بے شک مشکل کے ساتھ آسانی ہے	(Aur) beshak mushkil ke sath asani hai
+H	bu5641
+L	جو مشکل ہے اسے لکھیں، اور ساتھ وہ ایک قدم جو آج اٹھا سکتے ہیں۔	Write down your difficulty, and beside it the one step you can take today.
+S	وقت کی قدر	The value of time	dusk
+V	103:1	عصر کی قسم	Asr ki qasam
+V	103:2	کہ انسان نقصان میں ہے	Ke insan nuqsan mein hai
+V	103:3	مگر وہ لوگ جو ایمان لائے اور نیک عمل کرتے رہے اور آپس میں حق (بات) کی تلقین اور صبر کی تاکید کرتے رہے	Magar woh log jo iman laye aur nek amal karte rahe aur aapas mein haq (baat) ki talqeen aur sabr ki takeed karte rahe
+H	mu7424
+L	آج ایک گھنٹہ فون کے بغیر کسی اچھے کام میں لگائیں۔	Give one hour today to something good, without your phone.
+S	علم	Knowledge	lamp
+V	96:1	(اے محمدﷺ) اپنے پروردگار کا نام لے کر پڑھو جس نے (عالم کو) پیدا کیا	(Aye Muhammad ﷺ) apne parwardigar ka naam le kar parho jis ne (aalam ko) paida kiya
+V	96:2	جس نے انسان کو خون کی پھٹکی سے بنایا	Jis ne insan ko khoon ki phutki se banaya
+V	96:3	پڑھو اور تمہارا پروردگار بڑا کریم ہے	Parho aur tumhara parwardigar bara kareem hai
+V	96:4	جس نے قلم کے ذریعے سے علم سکھایا	Jis ne qalam ke zariye se ilm sikhaya
+V	96:5	اور انسان کو وہ باتیں سکھائیں جس کا اس کو علم نہ تھا	Aur insan ko woh baatein sikhayin jis ka us ko ilm na tha
+H	mu2699
+L	آج ایک نئی بات سیکھیں اور کسی ایک کو سکھائیں۔	Learn one new thing today and teach it to someone.
+S	محنت کی کمائی	Earning by honest work	wheat
+V	78:10	اور رات کو پردہ مقرر کیا	Aur raat ko parda muqarrar kiya
+V	78:11	اور دن کو معاش (کا وقت) قرار دیا	Aur din ko maash (ka waqt) qarar diya
+H	bu2072
+L	آج کا کام پوری دیانت سے اور وقت پر کریں۔	Do today's work honestly and on time.
+S	ثابت قدمی	Steadfastness	tree
+V	41:30	جن لوگوں نے کہا کہ ہمارا پروردگار خدا ہے پھر وہ (اس پر) قائم رہے ان پر فرشتے اُتریں گے (اور کہیں گے) کہ نہ خوف کرو اور نہ غمناک ہو اور بہشت کی جس کا تم سے وعدہ کیا جاتا ہے خوشی مناؤ	Jin logon ne kaha ke hamara parwardigar Khuda hai phir woh (is par) qaim rahe un par farishte utrenge (aur kahenge) ke na khauf karo aur na ghamnak ho aur bahisht ki jis ka tum se wada kiya jata hai khushi manao
+H	ib4240
+L	ایک چھوٹی نیکی چن لیں اور اسے روز کریں۔	Choose one small good deed and do it every day.
+S	شفا	Healing	rain
+V	17:82	اور ہم قرآن (کے ذریعے) سے وہ چیز نازل کرتے ہیں جو مومنوں کے لئے شفا اور رحمت ہے اور ظالموں کے حق میں تو اس سے نقصان ہی بڑھتا ہے	Aur hum Quran (ke zariye) se woh cheez nazil karte hain jo mominon ke liye shifa aur rehmat hai aur zalimon ke haq mein to is se nuqsan hi barhta hai
+H	mu5741
+L	بیمار ہوں تو دعا بھی کریں اور ڈاکٹر سے علاج بھی کروائیں۔	When you are ill, make dua and also get treatment from a doctor.
+S	لالچ سے بچنا	Staying away from greed	dusk
+V	102:1	(لوگو) تم کو (مال کی) بہت سی طلب نے غافل کر دیا	(Logo) tum ko (maal ki) bohat si talab ne ghafil kar diya
+V	102:2	یہاں تک کہ تم نے قبریں جا دیکھیں	Yahan tak ke tum ne qabrein ja dekhin
+H	mu2417
+L	کچھ خریدنے سے پہلے پوچھیں: کیا مجھے واقعی اس کی ضرورت ہے؟	Before you buy something, ask: do I really need it?
+G	سورۃ الحجرات کے سبق	Lessons of Surah Al-Hujurat
+S	رسول اللہ ﷺ کا ادب	Respect for the Messenger ﷺ	lamp
+V	49:2	اے اہل ایمان! اپنی آوازیں پیغمبر کی آواز سے اونچی نہ کرو اور جس طرح آپس میں ایک دوسرے سے زور سے بولتے ہو (اس طرح) ان کے روبرو زور سے نہ بولا کرو (ایسا نہ ہو) کہ تمہارے اعمال ضائع ہوجائیں اور تم کو خبر بھی نہ ہو	Aye ahl-e-iman! Apni aawazein paighambar ki aawaz se oonchi na karo aur jis tarah aapas mein aik doosre se zor se bolte ho (us tarah) un ke rubaru zor se na bola karo (aisa na ho) ke tumhare aamal zaya ho jayein aur tum ko khabar bhi na ho
+H	bu14
+L	آج جب بھی رسول اللہ ﷺ کا نام سنیں، درود پڑھیں۔	Whenever you hear the name of the Messenger ﷺ today, send blessings upon him.
+S	خبر کی تحقیق	Checking the news	peaks
+V	49:6	مومنو! اگر کوئی بدکردار تمہارے پاس کوئی خبر لے کر آئے تو خوب تحقیق کرلیا کرو (مبادا) کہ کسی قوم کو نادانی سے نقصان پہنچا دو۔ پھر تم کو اپنے کئے پر نادم ہونا پڑے	Momino! Agar koi badkirdar tumhare paas koi khabar le kar aaye to khoob tehqeeq kar liya karo (mubada) ke kisi qaum ko nadani se nuqsan pahuncha do. Phir tum ko apne kiye par nadim hona pare
+H	ab4992
+L	آج کوئی خبر یا میسج تحقیق کے بغیر آگے نہ بھیجیں۔	Do not pass on any news or message today without checking it.
+S	بھائی چارہ	Brotherhood	dates
+V	49:10	مومن تو آپس میں بھائی بھائی ہیں۔ تو اپنے دو بھائیوں میں صلح کرادیا کرو۔ اور خدا سے ڈرتے رہو تاکہ تم پر رحمت کی جائے	Momin to aapas mein bhai bhai hain. To apne do bhaiyon mein sulah kara diya karo. Aur Khuda se darte raho taake tum par rehmat ki jaye
+H	bu13
+L	دو ناراض لوگوں میں صلح کرانے کی کوشش کریں۔	Try to make peace between two people who are upset with each other.
+S	مذاق نہ اڑانا	Not mocking others	tree
+V	49:11	مومنو! کوئی قوم کسی قوم سے تمسخر نہ کرے ممکن ہے کہ وہ لوگ ان سے بہتر ہوں اور نہ عورتیں عورتوں سے (تمسخر کریں) ممکن ہے کہ وہ ان سے اچھی ہوں۔ اور اپنے (مومن بھائی) کو عیب نہ لگاؤ اور نہ ایک دوسرے کا برا نام رکھو۔ ایمان لانے کے بعد برا نام (رکھنا) گناہ ہے۔ اور جو توبہ نہ کریں وہ ظالم ہیں	Momino! Koi qaum kisi qaum se tamaskhur na kare mumkin hai ke woh log un se behtar hon aur na auratein auraton se (tamaskhur karein) mumkin hai ke woh un se achhi hon. Aur apne (momin bhai) ko aib na lagao aur na aik doosre ka bura naam rakho. Iman lane ke baad bura naam (rakhna) gunah hai. Aur jo tauba na karein woh zalim hain
+H	ib4213
+L	آج کسی کو برے نام سے نہ پکاریں، نہ سامنے نہ آن لائن۔	Do not call anyone by a bad name today, neither face to face nor online.
+S	غیبت سے بچنا	Staying away from backbiting	stars
+V	49:12	اے اہل ایمان! بہت گمان کرنے سے احتراز کرو کہ بعض گمان گناہ ہیں۔ اور ایک دوسرے کے حال کا تجسس نہ کیا کرو اور نہ کوئی کسی کی غیبت کرے۔ کیا تم میں سے کوئی اس بات کو پسند کرے گا کہ اپنے مرے ہوئے بھائی کا گوشت کھائے؟ اس سے تو تم ضرور نفرت کرو گے۔ (تو غیبت نہ کرو) اور خدا کا ڈر رکھو بے شک خدا توبہ قبول کرنے والا مہربان ہے	Aye ahl-e-iman! Bohat gumaan karne se ehtiraz karo ke baaz gumaan gunah hain. Aur aik doosre ke haal ka tajassus na kiya karo aur na koi kisi ki gheebat kare. Kya tum mein se koi is baat ko pasand karega ke apne mare hue bhai ka gosht khaye? Is se to tum zaroor nafrat karoge. (To gheebat na karo) aur Khuda ka dar rakho beshak Khuda tauba qabool karne wala meherban hai
+H	ib2544
+L	کسی کی برائی شروع ہو تو بات بدل دیں یا وہاں سے اٹھ جائیں۔	When people begin to speak ill of someone, change the subject or leave.
+S	سب برابر ہیں	All are equal	sea
+V	49:13	لوگو! ہم نے تم کو ایک مرد اور ایک عورت سے پیدا کیا اور تمہاری قومیں اور قبیلے بنائے۔ تاکہ ایک دوسرے کو شناخت کرو۔ اور خدا کے نزدیک تم میں زیادہ عزت والا وہ ہے جو زیادہ پرہیزگار ہے۔ بےشک خدا سب کچھ جاننے والا (اور) سب سے خبردار ہے	Logo! Hum ne tum ko aik mard aur aik aurat se paida kiya aur tumhari qaumein aur qabeele banaye. Taake aik doosre ko shanakht karo. Aur Khuda ke nazdeek tum mein zyada izzat wala woh hai jo zyada parhezgar hai. Beshak Khuda sab kuch janne wala (aur) sab se khabardar hai
+H	mu6543
+L	آج کسی کو اس کی قوم، رنگ یا پیسے سے نہ پرکھیں۔	Do not judge anyone today by their people, colour or money.
+G	گھر اور رشتے	Home and family
+S	والدین	Parents	nest
+V	17:23	اور تمہارے پروردگار نے ارشاد فرمایا ہے کہ اس کے سوا کسی کی عبادت نہ کرو اور ماں باپ کے ساتھ بھلائی کرتے رہو۔ اگر ان میں سے ایک یا دونوں تمہارے سامنے بڑھاپے کو پہنچ جائیں تو اُن کو اُف تک نہ کہنا اور نہ انہیں جھڑکنا اور اُن سے بات ادب کے ساتھ کرنا	Aur tumhare parwardigar ne irshad farmaya hai ke us ke siwa kisi ki ibadat na karo aur maan baap ke sath bhalai karte raho. Agar un mein se aik ya dono tumhare samne burhape ko pahunch jayein to un ko uff tak na kehna aur na unhein jhirakna aur un se baat adab ke sath karna
+H	bu5971
+L	آج والدین کے پاس بیٹھیں یا انہیں فون کریں۔ وہ دنیا میں نہ ہوں تو ان کے لیے دعا کریں۔	Sit with your parents today or call them. If they have passed away, pray for them.
+S	رشتہ دار	Relatives	dates
+V	17:26	اور رشتہ داروں اور محتاجوں اور مسافروں کو ان کا حق ادا کرو۔ اور فضول خرچی سے مال نہ اُڑاؤ	Aur rishtedaron aur mohtajon aur musafiron ko un ka haq ada karo. Aur fuzool kharchi se maal na urao
+H	bu2067
+L	جس رشتہ دار سے بہت دن سے بات نہیں ہوئی، آج اسے سلام بھیجیں۔	Send salam today to a relative you have not spoken to for a long time.
+S	اولاد	Children	nest
+V	25:74	اور وہ جو (خدا سے) دعا مانگتے ہیں کہ اے پروردگار ہم کو ہماری بیویوں کی طرف سے (دل کا چین) اور اولاد کی طرف سے آنکھ کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا امام بنا	Aur woh jo (Khuda se) dua maangte hain ke aye parwardigar hum ko hamari biwiyon ki taraf se (dil ka chain) aur aulad ki taraf se aankh ki thandak ata farma aur hamein parhezgaron ka imam bana
+H	mu6028
+L	آج بچوں کو وقت دیں، ان کی بات سنیں اور پیار سے بات کریں۔	Give children your time today: listen to them and speak with love.
+S	یتیم اور ضرورت مند	Orphans and those in need	dates
+V	93:9	تو تم بھی یتیم پر ستم نہ کرنا	To tum bhi yateem par sitam na karna
+V	93:10	اور مانگنے والے کو جھڑکی نہ دینا	Aur maangne wale ko jhirki na dena
+H	bu5304
+L	کسی یتیم یا ضرورت مند کی ایک ضرورت پوری کریں۔	Meet one need of an orphan or a person in need.
+G	لوگوں کے ساتھ	With people
+S	معاف کرنا	Forgiving	sea
+V	41:34	اور بھلائی اور برائی برابر نہیں ہوسکتی۔ تو (سخت کلامی کا) ایسے طریق سے جواب دو جو بہت اچھا ہو (ایسا کرنے سے تم دیکھو گے) کہ جس میں اور تم میں دشمنی تھی گویا وہ تمہارا گرم جوش دوست ہے	Aur bhalai aur burai barabar nahin ho sakti. To (sakht kalami ka) aise tareeq se jawab do jo bohat achha ho (aisa karne se tum dekhoge) ke jis mein aur tum mein dushmani thi goya woh tumhara garam josh dost hai
+H	bu3480
+L	آج کسی ایک کو دل سے معاف کر دیں۔	Forgive one person from your heart today.
+S	نرم بات	Gentle words	sprout
+V	17:53	اور میرے بندوں سے کہہ دو کہ (لوگوں سے) ایسی باتیں کہا کریں جو بہت پسندیدہ ہوں۔ کیونکہ شیطان (بری باتوں سے) ان میں فساد ڈلوا دیتا ہے۔ کچھ شک نہیں کہ شیطان انسان کا کھلا دشمن ہے	Aur mere bandon se keh do ke (logon se) aisi baatein kaha karein jo bohat pasandida hon. Kyunke shaitan (buri baaton se) un mein fasad dalwa deta hai. Kuch shak nahin ke shaitan insan ka khula dushman hai
+H	ab4807
+L	آج کوئی سخت بات کہنے سے پہلے رکیں اور اسے نرمی سے کہیں۔	Pause before a harsh word today, and say it gently.
+S	اچھے اخلاق	Good character	path
+V	25:63	اور خدا کے بندے تو وہ ہیں جو زمین پر آہستگی سے چلتے ہیں اور جب جاہل لوگ ان سے (جاہلانہ) گفتگو کرتے ہیں تو سلام کہتے ہیں	Aur Khuda ke bande to woh hain jo zameen par aahistagi se chalte hain aur jab jahil log un se (jahilana) guftagu karte hain to salam kehte hain
+H	bu3559
+L	آج ملنے والوں کو پہلے آپ سلام کریں۔	Be the first to greet the people you meet today.
+S	زبان کی حفاظت	Guarding the tongue	peaks
+V	104:1	ہر طعن آمیز اشارتیں کرنے والے چغل خور کی خرابی ہے	Har taan-aamez ishartein karne wale chughal khor ki kharabi hai
+H	na4995
+L	بولنے سے پہلے سوچیں: کیا یہ بات کسی کا دل دکھائے گی؟	Before you speak, think: will this hurt someone?
+S	سچ	Truthfulness	path
+V	33:70	مومنو خدا سے ڈرا کرو اور بات سیدھی کہا کرو	Momino Khuda se dara karo aur baat seedhi kaha karo
+H	bu6094
+L	آج مذاق میں بھی جھوٹ نہ بولیں۔	Do not lie today, not even as a joke.
+S	عاجزی	Humility	peaks
+V	17:37	اور زمین پر اکڑ کر (اور تن کر) مت چل کہ تو زمین کو پھاڑ تو نہیں ڈالے گا اور نہ لمبا ہو کر پہاڑوں (کی چوٹی) تک پہنچ جائے گا	Aur zameen par akar kar (aur tan kar) mat chal ke tu zameen ko phaar to nahin dalega aur na lamba ho kar paharon (ki choti) tak pahunch jayega
+H	mu267
+L	آج اپنی ایک غلطی مان لیں۔	Admit one mistake of yours today.
+S	حسد سے بچنا	Staying away from envy	sea
+V	113:5	اور حسد کرنے والے کی برائی سے جب حسد کرنے لگے	Aur hasad karne wale ki burai se jab hasad karne lage
+H	mu6526
+L	جس سے حسد محسوس ہو، اس کے لیے برکت کی دعا کریں۔	Pray for blessing for the person you feel envy towards.
+S	صدقہ	Charity	wheat
+V	2:261	جو لوگ اپنا مال خدا کی راہ میں خرچ کرتے ہیں ان (کے مال) کی مثال اس دانے کی سی ہے جس سے سات بالیں اگیں اور ہر ایک بال میں سو سو دانے ہوں اور خدا جس (کے مال) کو چاہتا ہے زیادہ کرتا ہے۔ وہ بڑی کشائش والا اور سب کچھ جاننے والا ہے	Jo log apna maal Khuda ki raah mein kharch karte hain un (ke maal) ki misaal us dane ki si hai jis se saat baalein ugein aur har aik baal mein sau sau dane hon aur Khuda jis (ke maal) ko chahta hai zyada karta hai. Woh bari kashaish wala aur sab kuch janne wala hai
+H	bu2591
+L	آج کچھ نہ کچھ صدقہ کریں، چاہے تھوڑا ہو۔	Give something in charity today, even a little.
+S	چھوٹی نیکی	Small good deeds	sprout
+V	99:7	تو جس نے ذرہ بھر نیکی کی ہو گی وہ اس کو دیکھ لے گا	To jis ne zarra bhar neki ki hogi woh us ko dekh lega
+V	99:8	اور جس نے ذرہ بھر برائی کی ہوگی وہ اسے دیکھ لے گا	Aur jis ne zarra bhar burai ki hogi woh use dekh lega
+H	bu2472
+L	راستے سے ایک تکلیف دہ چیز ہٹا دیں۔	Remove one harmful thing from the road.
+S	درخت لگانا	Planting a tree	sprout
+V	80:24	تو انسان کو چاہیئے کہ اپنے کھانے کی طرف نظر کرے	To insan ko chahiye ke apne khane ki taraf nazar kare
+V	80:25	بے شک ہم ہی نے پانی برسایا	Beshak hum hi ne paani barsaya
+V	80:26	پھر ہم ہی نے زمین کو چیرا پھاڑا	Phir hum hi ne zameen ko cheera phaara
+V	80:27	پھر ہم ہی نے اس میں اناج اگایا	Phir hum hi ne us mein anaj ugaya
+V	80:28	اور انگور اور ترکاری	Aur angoor aur tarkari
+H	mu3968
+L	ایک پودا لگائیں یا کسی پودے کو پانی دیں۔	Plant a sapling, or water a plant.
+G	نماز اور قرآن	Prayer and the Quran
+S	نماز میں دل لگانا	Humility in prayer	mihrab
+V	23:1	بےشک ایمان والے رستگار ہوگئے	Beshak iman wale rastgar ho gaye
+V	23:2	جو نماز میں عجزو نیاز کرتے ہیں	Jo namaz mein ajz o niyaz karte hain
+H	mu482
+L	آج ایک نماز میں سجدہ لمبا کریں اور اپنے دل کی بات اللہ سے کہیں۔	Make one sajdah longer today and tell Allah what is in your heart.
+S	مسجد جانا	Going to the mosque	path
+V	72:18	اور یہ کہ مسجدیں (خاص) خدا کی ہیں تو خدا کے ساتھ کسی اور کی عبادت نہ کرو	Aur yeh ke masjidein (khaas) Khuda ki hain to Khuda ke sath kisi aur ki ibadat na karo
+H	mu1524
+L	آج ایک نماز مسجد میں پڑھیں، یا گھر میں وقت پر پڑھیں۔	Pray one prayer in the mosque today, or at home on time.
+S	رات کی دعا	The dua of the night	stars
+V	51:17	رات کے تھوڑے سے حصے میں سوتے تھے	Raat ke thore se hisse mein sote thay
+V	51:18	اور اوقات سحر میں بخشش مانگا کرتے تھے	Aur auqat-e-sahar mein bakhshish maanga karte thay
+H	bu1145
+L	فجر سے دس منٹ پہلے اٹھیں اور دعا کریں۔	Wake ten minutes before Fajr and make dua.
+S	قرآن سیکھنا اور سکھانا	Learning and teaching the Quran	lamp
+V	54:17	اور ہم نے قرآن کو سمجھنے کے لئے آسان کردیا ہے تو کوئی ہے کہ سوچے سمجھے؟	Aur hum ne Quran ko samajhne ke liye aasan kar diya hai to koi hai ke soche samjhe?
+H	bu5027
+L	آج ایک آیت ترجمے کے ساتھ پڑھیں اور گھر میں کسی کو سنائیں۔	Read one verse with its meaning today and share it with someone at home.
+S	صفائی	Cleanliness	river
+V	74:4	اور اپنے کپڑوں کو پاک رکھو	Aur apne kapron ko paak rakho
+H	mu223
+L	آج اپنا کمرہ یا وضو کی جگہ صاف کریں۔	Clean your room or the place of wudu today.
+S	استغفار	Asking forgiveness	rain
+V	71:10	اور کہا کہ اپنے پروردگار سے معافی مانگو کہ وہ بڑا معاف کرنے والا ہے	Aur kaha ke apne parwardigar se maafi maango ke woh bara maaf karne wala hai
+V	71:11	وہ تم پر آسمان سے لگاتار مینہ برسائے گا	Woh tum par aasman se lagataar meenh barsaye ga
+V	71:12	اور مال اور بیٹوں سے تمہاری مدد فرمائے گا اور تمہیں باغ عطا کرے گا اور ان میں تمہارے لئے نہریں بہا دے گا	Aur maal aur beton se tumhari madad farmaye ga aur tumhein bagh ata kare ga aur un mein tumhare liye nehrein baha de ga
+H	bu6307
+L	آج ستر بار "استغفر اللہ" کہیں۔	Say "Astaghfirullah" seventy times today.
+G	اپنے آپ کو سنوارنا	Becoming better
+S	غصے پر قابو	Controlling anger	sea
+V	3:134	جو آسودگی اور تنگی میں (اپنا مال خدا کی راہ میں) خرچ کرتے ہیں اور غصے کو روکتے اور لوگوں کے قصور معاف کرتے ہیں اور خدا نیکوکاروں کو دوست رکھتا ہے	Jo aasoodgi aur tangi mein (apna maal Khuda ki raah mein) kharch karte hain aur ghusse ko rokte aur logon ke qasoor maaf karte hain aur Khuda nekokaron ko dost rakhta hai
+H	bu6114
+L	آج غصہ آئے تو چپ ہو جائیں، جواب بعد میں دیں۔	If you get angry today, stay silent and answer later.
+S	حیا	Modesty	sprout
+V	24:30	مومن مردوں سے کہہ دو کہ اپنی نظریں نیچی رکھا کریں اور اپنی شرم گاہوں کی حفاظت کیا کریں۔ یہ ان کے لئے بڑی پاکیزگی کی بات ہے اور جو کام یہ کرتے ہیں خدا ان سے خبردار ہے	Momin mardon se keh do ke apni nazrein neechi rakha karein aur apni sharm gahon ki hifazat kiya karein. Yeh un ke liye bari pakeezgi ki baat hai aur jo kaam yeh karte hain Khuda un se khabardar hai
+H	bu6117
+L	آج جو چیز دیکھنا ٹھیک نہ ہو، اسے فوراً بند کر دیں۔	Close at once anything today that is not right to look at.
+S	فضول خرچی سے بچنا	Not wasting money	wheat
+V	25:67	اور وہ جب خرچ کرتے ہیں تو نہ بےجا اُڑاتے ہیں اور نہ تنگی کو کام میں لاتے ہیں بلکہ اعتدال کے ساتھ۔ نہ ضرورت سے زیادہ نہ کم	Aur woh jab kharch karte hain to na be-ja urate hain aur na tangi ko kaam mein laate hain balke etidal ke sath. Na zaroorat se zyada na kam
+H	mu2388
+L	آج ایک غیر ضروری چیز نہ خریدیں، وہ پیسے کسی ضرورت مند کو دے دیں۔	Skip one thing you do not need today and give that money to someone in need.
+S	جو کہنا وہ کرنا	Doing what you say	tree
+V	61:2	مومنو! تم ایسی باتیں کیوں کہا کرتے ہو جو کیا نہیں کرتے	Momino! Tum aisi baatein kyun kaha karte ho jo kiya nahin karte
+V	61:3	خدا اس بات سے سخت بیزار ہے کہ ایسی بات کہو جو کرو نہیں	Khuda is baat se sakht bezaar hai ke aisi baat kaho jo karo nahin
+H	ab4872
+L	جس نیک کام کا دوسروں کو کہتے ہیں، آج وہ خود کریں۔	Do today the good thing you tell others to do.
+S	قرض اور وعدہ	Debts and promises	scales
+V	23:8	اور جو امانتوں اور اقراروں کو ملحوظ رکھتے ہیں	Aur jo amanaton aur iqraron ko malhooz rakhte hain
+H	bu2397
+L	اپنے قرض اور وعدے لکھ لیں، اور آج ایک پورا کریں۔	Write down your debts and promises, and settle one today.
+S	سفر کا سامان	Ready for the journey	dusk
+V	3:185	ہر متنفس کو موت کا مزا چکھنا ہے اور تم کو قیامت کے دن تمہارے اعمال کا پورا پورا بدلا دیا جائے گا۔ تو جو شخص آتش جہنم سے دور رکھا گیا اور بہشت میں داخل کیا گیا وہ مراد کو پہنچ گیا اور دنیا کی زندگی تو دھوکے کا سامان ہے	Har mutanaffis ko maut ka maza chakhna hai aur tum ko qayamat ke din tumhare aamal ka poora poora badla diya jaye ga. To jo shakhs aatish-e-jahannam se door rakha gaya aur bahisht mein dakhil kiya gaya woh murad ko pahunch gaya aur dunya ki zindagi to dhoke ka saman hai
+H	bu6416
+L	آج وہ ایک نیکی کریں جسے آپ کل پر چھوڑ رہے تھے۔	Do today the one good deed you were leaving for tomorrow.
+G	دوسروں کا خیال	Caring for others
+S	پڑوسی	Neighbours	dates
+V	4:36	اور خدا ہی کی عبادت کرو اور اس کے ساتھ کسی چیز کو شریک نہ بناؤ اور ماں باپ اور قرابت والوں اور یتیموں اور محتاجوں اور رشتہ دار ہمسائیوں اور اجنبی ہمسائیوں اور رفقائے پہلو (یعنی پاس بیٹھنے والوں) اور مسافروں اور جو لوگ تمہارے قبضے میں ہوں سب کے ساتھ احسان کرو کہ خدا (احسان کرنے والوں کو دوست رکھتا ہے اور) تکبر کرنے والے بڑائی مارنے والے کو دوست نہیں رکھتا	Aur Khuda hi ki ibadat karo aur us ke sath kisi cheez ko shareek na banao aur maan baap aur qarabat walon aur yateemon aur mohtajon aur rishta daar hamsayon aur ajnabi hamsayon aur rufaqa-e-pehlu (yaani paas baithne walon) aur musafiron aur jo log tumhare qabze mein hon sab ke sath ehsan karo ke Khuda (ehsan karne walon ko dost rakhta hai aur) takabbur karne wale barai maarne wale ko dost nahin rakhta
+H	ib3362
+L	آج اپنے کھانے میں سے کچھ پڑوسی کو بھیجیں۔	Send some of your food to a neighbour today.
+S	بیمار کی عیادت	Visiting the sick	river
+V	90:17	پھر ان لوگوں میں بھی (داخل) ہو جو ایمان لائے اور صبر کی نصیحت اور (لوگوں پر) شفقت کرنے کی وصیت کرتے رہے	Phir un logon mein bhi (dakhil) ho jo iman laye aur sabr ki naseehat aur (logon par) shafqat karne ki wasiyat karte rahe
+H	mu2568
+L	آج کسی بیمار سے ملیں یا اسے فون کریں۔	Visit or call someone who is ill today.
+S	صلح کرانا	Making peace	path
+V	4:114	ان لوگوں کی بہت سی مشورتیں اچھی نہیں ہاں (اس شخص کی مشورت اچھی ہوسکتی ہے) جو خیرات یا نیک بات یا لوگوں میں صلح کرنے کو کہے اور جو ایسے کام خدا کی خوشنودی حاصل کرنے کے لئے کرے گا تو ہم اس کو بڑا ثواب دیں گے	Un logon ki bohat si mashwaratein achhi nahin haan (us shakhs ki mashwarat achhi ho sakti hai) jo khairaat ya nek baat ya logon mein sulah karne ko kahe aur jo aise kaam Khuda ki khushnudi hasil karne ke liye kare ga to hum us ko bara sawab dein ge
+H	bu2692
+L	دو ناراض لوگوں تک ایک دوسرے کی اچھی بات پہنچائیں۔	Carry a good word between two people who are upset with each other.
+S	دوسروں کے لیے دعا	Dua for others	stars
+V	59:10	اور (ان کے لئے بھی) جو ان (مہاجرین) کے بعد آئے (اور) دعا کرتے ہیں کہ اے پروردگار ہمارے اور ہمارے بھائیوں کے جو ہم سے پہلے ایمان لائے ہیں گناہ معاف فرما اور مومنوں کی طرف سے ہمارے دل میں کینہ (وحسد) نہ پیدا ہونے دے۔ اے ہمارے پروردگار تو بڑا شفقت کرنے والا مہربان ہے	Aur (un ke liye bhi) jo un (muhajireen) ke baad aaye (aur) dua karte hain ke aye parwardigar hamare aur hamare bhaiyon ke jo hum se pehle iman laye hain gunah maaf farma aur mominon ki taraf se hamare dil mein keena (o hasad) na paida hone de. Aye hamare parwardigar tu bara shafqat karne wala meharban hai
+H	mu2733
+L	آج کسی کا نام لے کر چپکے سے اس کے لیے دعا کریں۔	Quietly make dua for someone by name today.
+S	بیٹیوں کی قدر	Valuing daughters	nest
+V	42:49	(تمام) بادشاہت خدا ہی کی ہے آسمانوں کی بھی اور زمین کی بھی۔ وہ جو چاہتا ہے پیدا کرتا ہے۔ جسے چاہتا ہے بیٹیاں عطا کرتا ہے اور جسے چاہتا ہے بیٹے بخشتا ہے	(Tamam) badshahat Khuda hi ki hai aasmanon ki bhi aur zameen ki bhi. Woh jo chahta hai paida karta hai. Jise chahta hai betiyan ata karta hai aur jise chahta hai bete bakhshta hai
+H	ti1914
+L	آج کسی بیٹی یا بہن کی حوصلہ افزائی کریں۔	Encourage a daughter or a sister today.
+S	صدقہ جاریہ	Charity that goes on	well
+V	36:12	بےشک ہم مردوں کو زندہ کریں گے اور جو کچھ وہ آگے بھیج چکے اور (جو) ان کے نشان پیچھے رہ گئے ہم ان کو قلمبند کرلیتے ہیں۔ اور ہر چیز کو ہم نے کتاب روشن (یعنی لوح محفوظ) میں لکھ رکھا ہے	Beshak hum murdon ko zinda karein ge aur jo kuch woh aage bhej chuke aur (jo) un ke nishan peeche reh gaye hum un ko qalamband kar lete hain. Aur har cheez ko hum ne kitab-e-roshan (yaani Lauh-e-Mehfooz) mein likh rakha hai
+H	mu4223
+L	ایسا ایک کام شروع کریں جس سے لوگوں کو بعد میں بھی فائدہ ہو۔	Begin one thing that will go on helping people later.
+word	The stories of the other Prophets will be added here, in sha Allah.	Yeh qisse sirf Quran ki ayaat mein bayan kiye gaye hain.	هذه القصص مروية بآيات القرآن فقط.
+word	Adam, peace be upon him	Hazrat Adam Alaihis Salam	آدم عليه السلام
+word	A successor on earth	Zameen mein naib	خليفة في الأرض
+word	The names of all things	Sab cheezon ke naam	الأسماء كلها
+word	A home in Paradise	Jannat mein ghar	السكن في الجنة
+word	The deceit of Satan	Shaitan ka dhoka	خداع الشيطان
+word	The dua of repentance	Tauba ki dua	دعاء التوبة
+word	Allah forgave him	Allah ne maaf kar diya	فتاب الله عليه
+word	The promise of guidance	Hidayat ka wada	الوعد بالهدى
+word	Idris, Al-Yasa and Dhul-Kifl, peace be upon them	Hazrat Idrees, Al-Yasa aur Zul-Kifl Alaihimus Salam	إدريس واليسع وذو الكفل عليهم السلام
+word	A man of truth and a prophet	Nihayat sache nabi	صدّيق نبي
+word	A high place	Buland maqam	المكان العليّ
+word	They were patient	Sabr karne wale	كانوا من الصابرين
+word	In the mercy of Allah	Allah ki rehmat mein	في رحمة الله
+word	Among the best of people	Nek logon mein se	من الأخيار
+word	Nuh, peace be upon him	Hazrat Nooh Alaihis Salam	نوح عليه السلام
+word	Sent to his people	Apni qaum ki taraf	إلى قومه
+word	Calling them night and day	Raat din ki pukar	الدعوة ليلًا ونهارًا
+word	The command to build the ark	Kashti banane ka hukm	الأمر بصنع الفلك
+word	The people mock him	Qaum ka mazaq	سخرية القوم
+word	They board in the name of Allah	Allah ke naam se sawar	الركوب باسم الله
+word	Water from the sky and the earth	Aasman aur zameen ka paani	ماء السماء والأرض
+word	Waves like mountains	Pahar jaisi lehrein	موج كالجبال
+word	The ark rests on Al-Judi	Kashti Joodi par thehri	استوت على الجودي
+word	A sign for all people	Sab ke liye nishani	آية للعالمين
+word	Hud, peace be upon him	Hazrat Hood Alaihis Salam	هود عليه السلام
+word	Sent to the people of Aad	Qaum-e-Aad ki taraf	إلى قوم عاد
+word	Their tall buildings	Oonchi imaratein	البنيان الرفيع
+word	A cloud, or a punishment	Badal ya azab	سحاب أم عذاب
+word	Seven nights and eight days	Saat raat aur aath din	سبع ليال وثمانية أيام
+word	The believers are saved	Iman wale bach gaye	نجاة المؤمنين
+word	Salih, peace be upon him	Hazrat Saleh Alaihis Salam	صالح عليه السلام
+word	Sent to the people of Thamud	Qaum-e-Samood ki taraf	إلى ثمود
+word	Houses in the mountains	Paharon mein ghar	بيوت في الجبال
+word	The she-camel of Allah	Allah ki oontni	ناقة الله
+word	They killed the she-camel	Oontni ko maar dala	عقروا الناقة
+word	The blast	Chinghar	الصيحة
+word	Saved from disgrace	Ruswai se bachao	النجاة من الخزي
+word	Ibrahim, peace be upon him	Hazrat Ibrahim Alaihis Salam	إبراهيم عليه السلام
+word	Turning to the Maker of the heavens	Aasmanon ke Khaliq ki taraf	التوجه إلى فاطر السماوات
+word	The idols are broken	But toot gaye	تحطيم الأصنام
+word	They decide to burn him	Aag mein dalne ka faisla	قرار إحراقه
+word	O fire, be cool	Aye aag, thandi ho ja	يا نار كوني بردًا
+word	Allah turned their plan around	Allah ne chaal ulat di	ردّ الله كيدهم
+word	Ismail, peace be upon him	Hazrat Ismail Alaihis Salam	إسماعيل عليه السلام
+word	The barren valley	Be-aab wadi	واد غير ذي زرع
+word	The father's dream, the son's answer	Baap ka khwab, bete ka jawab	رؤيا الأب وجواب الابن
+word	They both submit	Hukm maan liya	فلما أسلما
+word	The great sacrifice	Bari qurbani	الذبح العظيم
+word	The foundations of the Kaaba	Kaaba ki bunyadein	قواعد البيت
+word	True to his promise	Wade ke sache	صادق الوعد
+word	Ishaq and Yaqub, peace be upon them	Hazrat Ishaq aur Hazrat Yaqoob Alaihimas Salam	إسحاق ويعقوب عليهما السلام
+word	The honoured guests	Muazziz mehman	الضيف المكرمون
+word	Hospitality	Mehmanon ki khatir	إكرام الضيف
+word	The good news	Khushkhabri	البشرى
+word	The power of Allah	Allah ki qudrat	قدرة الله
+word	A prophet among the righteous	Nekokar nabi	نبيًا من الصالحين
+word	Leaders who did good	Nek peshwa	أئمة يهدون بأمرنا
+word	Lut, peace be upon him	Hazrat Loot Alaihis Salam	لوط عليه السلام
+word	A trustworthy messenger	Amanat dar paighambar	رسول أمين
+word	His people deny him	Qaum ne jhutlaya	تكذيب القوم
+word	Leave in the night	Raat ko nikal jao	الخروج ليلًا
+word	The town is overturned	Basti ulat di gayi	قلب القرية
+word	The reward of the grateful	Shukr karne walon ka badla	جزاء الشاكرين
+word	A clear sign	Khuli nishani	آية بينة
+word	Yusuf, peace be upon him	Hazrat Yusuf Alaihis Salam	يوسف عليه السلام
+word	The dream of eleven stars	Gyarah sitaron ka khwab	رؤيا أحد عشر كوكبًا
+word	The deep well	Gehra kunwan	غيابة الجب
+word	The patience of Yaqub	Yaqoob Alaihis Salam ka sabr	صبر يعقوب عليه السلام
+word	A caravan comes	Qafla aa pahuncha	جاءت سيارة
+word	Prison rather than sin	Gunah se behtar qaid	السجن أحب من المعصية
+word	The dream of the king	Badshah ka khwab	رؤيا الملك
+word	Seven years of harvest	Saat saal ki kheti	سبع سنين دأبًا
+word	The stores of the land	Mulk ke khazane	خزائن الأرض
+word	I am Yusuf	Main hi Yusuf hoon	أنا يوسف
+word	No blame on you today	Aaj koi malamat nahin	لا تثريب عليكم اليوم
+word	The shirt brings good news	Kurte ki khushkhabri	بشرى القميص
+word	The dua of Yusuf	Yusuf Alaihis Salam ki dua	دعاء يوسف عليه السلام
+word	Ayyub, peace be upon him	Hazrat Ayyub Alaihis Salam	أيوب عليه السلام
+word	A dua in illness	Bimari mein dua	الدعاء في المرض
+word	The cool spring	Thanda chashma	مغتسل بارد وشراب
+word	A mercy from Allah	Allah ki taraf se rehmat	رحمة من الله
+word	An excellent servant	Bohat khoob bande	نعم العبد
+word	Shuayb, peace be upon him	Hazrat Shuaib Alaihis Salam	شعيب عليه السلام
+word	Advice to his people	Qaum ko naseehat	نصح القوم
+word	Full measure and true weight	Poora naapo, poora tolo	أوفوا الكيل والميزان
+word	He only wants to set things right	Islah ki koshish	إن أريد إلا الإصلاح
+word	The day of the shadow	Saiban ka azab	عذاب يوم الظلة
+word	The believers are rescued	Iman walon ki nijat	نجاة الذين آمنوا
+word	Musa, peace be upon him	Hazrat Musa Alaihis Salam	موسى عليه السلام
+word	A chest on the river	Darya mein aik sandooq	في اليمّ
+word	Back to his mother	Maan ke paas wapsi	العودة إلى أمه
+word	The shade of Madyan	Madyan ka saya	ظل مدين
+word	A fire by Mount Tur	Toor ki taraf aag	نار من جانب الطور
+word	The blessed valley	Mubarak wadi	البقعة المباركة
+word	The staff	Lathi	العصا
+word	The first sign	Pehli nishani	الآية الأولى
+word	The second sign	Doosri nishani	الآية الأخرى
+word	The dua for an open heart	Seena kholne ki dua	دعاء شرح الصدر
+word	The magicians believe	Jadugar iman le aaye	إيمان السحرة
+word	My Lord is with me	Mera Rab mere sath hai	إن معي ربي
+word	The sea splits	Samandar phat gaya	انفلاق البحر
+word	Rescue	Nijat	النجاة
+word	Twelve springs	Barah chashme	اثنتا عشرة عينًا
+word	Allah speaks to him	Allah ka kalam	كلام الله
+word	Harun, peace be upon him	Hazrat Haroon Alaihis Salam	هارون عليه السلام
+word	A dua for his brother	Bhai ke liye dua	دعاء لأخيه
+word	To remember Allah much	Allah ko bohat yaad karein	كي نذكرك كثيرًا
+word	The dua is granted	Dua qabool ho gayi	أوتيت سؤلك
+word	Speak to him gently	Narmi se baat	قولًا لينًا
+word	I am with you both	Main tumhare sath hoon	إنني معكما
+word	He warns the people	Qaum ko samjhaya	تحذير القوم
+word	Peace upon Musa and Harun	Musa aur Haroon par salam	سلام على موسى وهارون
+word	Dawud, peace be upon him	Hazrat Dawood Alaihis Salam	داود عليه السلام
+word	A servant of strength	Quwwat wale bande	عبدنا ذو الأيد
+word	Mountains and birds glorify with him	Pahar aur parinde tasbeeh karte	تسبيح الجبال والطير
+word	Iron made soft	Loha narm ho gaya	ألنّا له الحديد
+word	Making coats of mail	Zirhein banana	صنعة الدروع
+word	Wisdom and judgement	Hikmat aur faisla	الحكمة وفصل الخطاب
+word	The command to be just	Insaf ka hukm	الأمر بالعدل
+word	Sulaiman, peace be upon him	Hazrat Sulaiman Alaihis Salam	سليمان عليه السلام
+word	The speech of birds	Parindon ki boli	منطق الطير
+word	A kingdom like no other	Be-misaal badshahi	ملك لا ينبغي لأحد
+word	The wind is made to serve him	Hawa tabe kar di	تسخير الريح
+word	What the ant said	Cheenti ki baat	قول النملة
+word	The dua of gratitude	Shukr ki dua	دعاء الشكر
+word	The news of the hoopoe	Hudhud ki khabar	نبأ الهدهد
+word	The throne of the Queen of Sheba	Malika Saba ka takht	عرش ملكة سبأ
+word	The letter of Sulaiman	Sulaiman Alaihis Salam ka khat	كتاب سليمان عليه السلام
+word	The palace of glass	Sheeshe ka mahal	الصرح الممرد
+word	The staff that held him	Asa	المنسأة
+word	Ilyas, peace be upon him	Hazrat Ilyas Alaihis Salam	إلياس عليه السلام
+word	The best of creators	Sab se behtar Khaliq	أحسن الخالقين
+word	The people refuse	Qaum ka inkar	إنكار القوم
+word	His good name remains	Achha zikr baqi raha	الذكر الحسن
+word	Zakariya, peace be upon him	Hazrat Zakariya Alaihis Salam	زكريا عليه السلام
+word	A quiet call	Chupke se pukar	نداء خفي
+word	The provision of Maryam	Maryam Alaihas Salam ka rizq	رزق مريم عليها السلام
+word	The dua for a child	Aulad ki dua	دعاء الذرية
+word	The good news of Yahya	Yahya ki khushkhabri	البشرى بيحيى
+word	Quick to do good	Neki mein jaldi	المسارعة في الخيرات
+word	Remember Him morning and evening	Subah shaam yaad karo	سبحوا بكرة وعشيًا
+word	Yahya, peace be upon him	Hazrat Yahya Alaihis Salam	يحيى عليه السلام
+word	Hold the Book firmly	Kitab ko mazbooti se thamo	خذ الكتاب بقوة
+word	Tenderness and purity	Shafqat aur pakeezgi	حنان وزكاة
+word	Good to his parents	Maan baap se neki	بر الوالدين
+word	Peace upon him	Un par salam	سلام عليه
+word	Isa, peace be upon him	Hazrat Isa Alaihis Salam	عيسى عليه السلام
+word	Maryam, the chosen	Paak Maryam	اصطفاء مريم
+word	To a place in the east	Mashriq ki taraf	مكانًا شرقيًا
+word	The good news of the angel	Farishte ki khushkhabri	بشرى الملك
+word	The palm and the stream	Khajoor aur chashma	النخلة والسري
+word	The child speaks	Bache ne kaha	كلام الصبي
+word	Signs by the leave of Allah	Allah ke hukm se nishaniyan	آيات بإذن الله
+word	The table from heaven	Aasmani khwan	المائدة
+word	Allah raised him to Himself	Allah ne apni taraf utha liya	رفعه الله إليه
+word	The straight path	Seedha rasta	الصراط المستقيم
+word	Muhammad ﷺ	Hazrat Muhammad ﷺ	محمد ﷺ
+word	An orphan given shelter	Yateem ko jagah di	إيواء اليتيم
+word	The first revelation, in Hira	Ghar-e-Hira mein pehli wahi	الوحي الأول في حراء
+word	Arise and warn	Utho aur khabardar karo	قم فأنذر
+word	The night journey	Isra ki raat	ليلة الإسراء
+word	The cave of Thawr	Ghar-e-Saur	غار ثور
+word	The help of Allah and the victory	Allah ki madad aur fatah	نصر الله والفتح
+word	His name is raised high	Zikr buland kiya	ورفعنا لك ذكرك
+word	A mercy to all the worlds	Tamam jahanon ke liye rehmat	رحمة للعالمين
+word	The best example	Behtareen namoona	الأسوة الحسنة
+word	The advice of Luqman	Hazrat Luqman ki naseehatein	وصايا لقمان
+word	Wisdom and gratitude	Hikmat aur shukr	الحكمة والشكر
+word	Do not join others with Allah	Shirk na karna	لا تشرك بالله
+word	The right of parents	Maan baap ka haq	حق الوالدين
+word	The weight of a mustard seed	Rai ke dane ke barabar	مثقال حبة من خردل
+word	Prayer and patience	Namaz aur sabr	الصلاة والصبر
+word	Do not be proud	Takabbur na karna	ترك الكبر
+word	Lower your voice	Awaz neechi rakhna	اغضض من صوتك
+word	Dhul-Qarnayn	Zul-Qarnain	ذو القرنين
+word	Power in the land	Zameen mein iqtidar	التمكين في الأرض
+word	The journey to the west	Maghrib ka safar	رحلة المغرب
+word	The journey to the east	Mashriq ka safar	رحلة المشرق
+word	Yajuj and Majuj	Yajooj aur Majooj	يأجوج ومأجوج
+word	The wall of iron	Lohe ki deewar	سد الحديد
+word	A mercy from my Lord	Mere Rab ki meharbani	رحمة من ربي
+word	The treasure of Qarun	Qaroon ka khazana	كنوز قارون
+word	The keys of his treasures	Khazanon ki chabiyan	مفاتح الكنوز
+word	The advice of his people	Qaum ki naseehat	نصيحة قومه
+word	His proud answer	Ghuroor ka jawab	جواب المغرور
+word	What the wise said	Ilm walon ki baat	قول أهل العلم
+word	The earth swallowed him	Zameen ne nigal liya	خسف الأرض
+word	The home of the hereafter	Aakhirat ka ghar	الدار الآخرة
+word	Prayer and the Quran	Namaz aur Quran	الصلاة والقرآن
+word	Humility in prayer	Namaz mein dil lagana	الخشوع في الصلاة
+word	Make one sajdah longer today and tell Allah what is in your heart.	Aaj aik namaz mein sajda lamba karein aur apne dil ki baat Allah se kahein.	أطل سجدة واحدة اليوم وادعُ الله بما في قلبك.
+word	Going to the mosque	Masjid jana	المشي إلى المسجد
+word	Pray one prayer in the mosque today, or at home on time.	Aaj aik namaz masjid mein parhein, ya ghar mein waqt par parhein.	صلِّ اليوم صلاة في المسجد، أو في البيت في وقتها.
+word	The dua of the night	Raat ki dua	دعاء الليل
+word	Wake ten minutes before Fajr and make dua.	Fajr se das minute pehle uthein aur dua karein.	استيقظ قبل الفجر بعشر دقائق وادعُ الله.
+word	Learning and teaching the Quran	Quran seekhna aur sikhana	تعلم القرآن وتعليمه
+word	Read one verse with its meaning today and share it with someone at home.	Aaj aik ayat tarjume ke sath parhein aur ghar mein kisi ko sunayein.	اقرأ اليوم آية مع معناها وأخبر بها أحدًا في بيتك.
+word	Cleanliness	Safai	النظافة
+word	Clean your room or the place of wudu today.	Aaj apna kamra ya wuzu ki jagah saaf karein.	نظّف اليوم غرفتك أو مكان الوضوء.
+word	Asking forgiveness	Istighfar	الاستغفار
+word	Say "Astaghfirullah" seventy times today.	Aaj sattar baar "Astaghfirullah" kahein.	قل اليوم «أستغفر الله» سبعين مرة.
+word	Becoming better	Apne aap ko sanwarna	تزكية النفس
+word	Controlling anger	Ghusse par qaboo	كظم الغيظ
+word	If you get angry today, stay silent and answer later.	Aaj ghussa aaye to chup ho jayein, jawab baad mein dein.	إن غضبت اليوم فاسكت وأجّل الرد.
+word	Modesty	Haya	الحياء
+word	Close at once anything today that is not right to look at.	Aaj jo cheez dekhna theek na ho, use fauran band kar dein.	أغلق اليوم فورًا كل ما لا يحل النظر إليه.
+word	Not wasting money	Fuzool kharchi se bachna	ترك الإسراف
+word	Skip one thing you do not need today and give that money to someone in need.	Aaj aik ghair zaroori cheez na khareedein, woh paise kisi zarooratmand ko de dein.	اترك اليوم شراء شيء لا تحتاجه وأعطِ ثمنه لمحتاج.
+word	Doing what you say	Jo kehna woh karna	مطابقة القول للعمل
+word	Do today the good thing you tell others to do.	Jis nek kaam ka doosron ko kehte hain, aaj woh khud karein.	افعل اليوم الخير الذي تأمر به غيرك.
+word	Debts and promises	Qarz aur wada	الدَّين والوعد
+word	Write down your debts and promises, and settle one today.	Apne qarz aur wade likh lein, aur aaj aik poora karein.	اكتب ديونك ووعودك وأوفِ اليوم بواحد منها.
+word	Ready for the journey	Safar ka saman	زاد السفر
+word	Do today the one good deed you were leaving for tomorrow.	Aaj woh aik neki karein jise aap kal par chhor rahe thay.	افعل اليوم الخير الذي كنت تؤجله إلى الغد.
+word	Caring for others	Doosron ka khayal	العناية بالآخرين
+word	Neighbours	Parosi	الجار
+word	Send some of your food to a neighbour today.	Aaj apne khane mein se kuch parosi ko bhejein.	أرسل اليوم شيئًا من طعامك إلى جارك.
+word	Visiting the sick	Bimar ki ayadat	عيادة المريض
+word	Visit or call someone who is ill today.	Aaj kisi bimar se milein ya use phone karein.	زر اليوم مريضًا أو اتصل به.
+word	Making peace	Sulah karana	الإصلاح بين الناس
+word	Carry a good word between two people who are upset with each other.	Do naraz logon tak aik doosre ki achhi baat pahunchayein.	انقل كلمة طيبة بين متخاصمين.
+word	Dua for others	Doosron ke liye dua	الدعاء للآخرين
+word	Quietly make dua for someone by name today.	Aaj kisi ka naam le kar chupke se us ke liye dua karein.	ادعُ اليوم لشخص باسمه دون أن يعلم.
+word	Valuing daughters	Betiyon ki qadar	قدر البنات
+word	Encourage a daughter or a sister today.	Aaj kisi beti ya behan ki hausla afzai karein.	شجّع اليوم بنتًا أو أختًا.
+word	Charity that goes on	Sadqa jariya	الصدقة الجارية
+word	Begin one thing that will go on helping people later.	Aisa aik kaam shuru karein jis se logon ko baad mein bhi faida ho.	ابدأ عملًا واحدًا يبقى نفعه للناس.
+word	Language of the story	Qisse ki zaban	لغة القصة
+word	Speed of the voice	Awaz ki raftar	سرعة الصوت
+word	These stories are told only in verses of the Quran.	Yeh qisse sirf Quran ki ayaat mein bayan kiye gaye hain.	هذه القصص مروية بآيات القرآن فقط.
+say	The stories of the other Prophets will be added here, in sha Allah.	یہ قصے صرف قرآن کی آیات میں بیان کیے گئے ہیں۔	These stories are told only in verses of the Quran.
+pic	st_adam_1	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_adam_2	st_kahf_7-1.webp	5863d303c8798185946be6ee8e89ac477e0abb1d21a3a7a962492db8b0d89f08	370410
+pic	st_adam_3	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_adam_4	st_bagh_1-1.webp	dba3b57a9641eb063b39cc096aedff0f47cacc88daba12e8847048ddf82f1d2a	242368
+pic	st_adam_5	st_sabaq_rain-1.webp	881b4ff09868d56d855cb9002b64990cbae937ce25d8144723bded8d03049c24	136554
+pic	st_adam_6	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_adam_7	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_idris_1	st_sabaq_lamp-1.webp	6e62b5bf11c3f6843f259d8da7bf04b853fb3d2b9e2897ee9d818418f31879af	86422
+pic	st_idris_2	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_idris_3	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_idris_4	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_idris_5	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_nuh_1	st_yunus_1-1.webp	55374d03aa5d6f5841c53d067a769cf2d2c63d6b1e03bfa773946887241d82d5	88400
+pic	st_nuh_2	st_yunus_9-1.webp	3daa2fb29ab3df96f2e06f5c2355d52beb2500499b216146d2d50ecd8afa8258	97110
+pic	st_nuh_3	st_scene_ark-1.webp	6fc27d4bddc720fede41c55a433164ab53ded85d8c012affe7def3e6d40f8918	91128
+pic	st_nuh_4	st_scene_ark2-1.webp	94d628aca2a047f6cecaea9507a3eb44b82340f9e6893064fc11663d5fa0dec7	99700
+pic	st_nuh_5	st_scene_ark3-1.webp	9255811e8ab4738ad3f08a30f08614c7a6029282756f3fecee9f11e5485bda63	51496
+pic	st_nuh_6	st_scene_flood-1.webp	2d8cc9fab0602bfab8e280978b33acc5b3109f51dbd3925a31fc6445d8cc47d0	62132
+pic	st_nuh_7	st_scene_waves-1.webp	f1fc6904789d9782015d2f4562a3f9101360a9e9ecdde44f8590bde7c88f0e24	64978
+pic	st_nuh_8	st_scene_judi-1.webp	cea978dc0776736d61599fa14f25c6c451294cfc45d6c43c322f583c75832466	17202
+pic	st_nuh_9	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_hud_1	st_sabaq_dusk-1.webp	31de92be5d96d0a170f0604c386b58141f9ef0cd8b81b4945c4986b2ff27a5ec	104632
+pic	st_hud_2	st_scene_pillars-1.webp	82d2b4b7c3eb7fe4e966a63fd26b6cac269289e20f3a03c52fb035357a691b43	45492
+pic	st_hud_3	st_scene_cloud-1.webp	43afeb9c7f572806efcac837d493ddefac76cfb30a77ee34a8d720ba5fe96eb6	33560
+pic	st_hud_4	st_scene_wind-1.webp	a19ccfa493286000e9180e2ae257ff850c8697632dfc66d7cb4af42872dfe0c4	26020
+pic	st_hud_5	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_salih_1	st_kahf_1-1.webp	c14e79e2118067f36953ac0f673b7cf55d5ed8b2a03d356d0a7fd104df1dd6f4	136470
+pic	st_salih_2	st_scene_thamud-1.webp	a0b8f5e5585512ef17673257b9b19197d39bbbd0bc93d2af7d2fdad3bdfd0aa0	59536
+pic	st_salih_3	st_scene_well-1.webp	5ecf90c024b36066bfff54a1d8ecc4522c0b0d63ee6458a992a9edf5e2011af4	54600
+pic	st_salih_4	st_kahf_3-1.webp	a37aee349b98c852e83280d4291f66c22c1afa4911446e19638aa69c7742dda0	177306
+pic	st_salih_5	st_scene_ruins-1.webp	415b355e4972e21c006a01eeca531e10bb13a03132cdea94a35a3863ae58324a	27274
+pic	st_salih_6	st_sabaq_dusk-1.webp	31de92be5d96d0a170f0604c386b58141f9ef0cd8b81b4945c4986b2ff27a5ec	104632
+pic	st_ibrahim_1	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_ibrahim_2	st_scene_broken-1.webp	c796995267f9d4af3e03e4064abc5e4e2650ee612da75c561e8ff7f51d3a66e8	59398
+pic	st_ibrahim_3	st_scene_bonfire-1.webp	de2a99af7d171bb0d1689efbda398edb2174e83a91c33417b159f9fd9b8c7d69	81062
+pic	st_ibrahim_4	st_scene_coolfire-1.webp	3090c8b3bbfd9c2ffa5add16539a34b42e57817e38761bacbc690896297b0198	140002
+pic	st_ibrahim_5	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_ismail_1	st_scene_barren-1.webp	cfbdffef6d6daace374d9c97c8006e6cb126c0e416eef8bebcd982b3c26f547b	26100
+pic	st_ismail_2	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_ismail_3	st_kahf_1-1.webp	c14e79e2118067f36953ac0f673b7cf55d5ed8b2a03d356d0a7fd104df1dd6f4	136470
+pic	st_ismail_4	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_ismail_5	st_scene_build-1.webp	f39e9fb6b6593df230040b26e5962f5ae86a3f254e5872880ba0e4840a8557ef	24210
+pic	st_ismail_6	st_feel_6-1.webp	f3b05063cac6f0fefeba7c6efc546b50818de760d67c746ccc87550b2da89add	80886
+pic	st_ishaq_1	st_scene_tent-1.webp	8b6c0eee907f5febc2df2f4d110d4614b7eac6445542115f23ec3156ecf4c5b3	41970
+pic	st_ishaq_2	st_sabaq_dates-1.webp	ec2b2875052a02085f25d85f0cba4a1abeb0ad51b68c5594c1754338f052a3f0	128300
+pic	st_ishaq_3	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_ishaq_4	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_ishaq_5	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_ishaq_6	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_lut_1	st_yunus_1-1.webp	55374d03aa5d6f5841c53d067a769cf2d2c63d6b1e03bfa773946887241d82d5	88400
+pic	st_lut_2	st_kahf_2-1.webp	18892a70b65fca51a9aba4f93cce5bcbbbc1f5e448d87a6cff6b03f3a38ed2c2	61170
+pic	st_lut_3	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_lut_4	st_feel_4-1.webp	0f29a5ddc2f99191e878474cc0539846aeef273435d05847261358b905196e37	90392
+pic	st_lut_5	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_lut_6	st_scene_ruins-1.webp	415b355e4972e21c006a01eeca531e10bb13a03132cdea94a35a3863ae58324a	27274
+pic	st_yusuf_1	st_scene_dream-1.webp	5c899da10b441cd1a211a2ef65860c2fc5480e1cd786cf0291fb2fb1df506449	33746
+pic	st_yusuf_2	st_scene_inwell-1.webp	d7e1fc237380b2e7413d382744e38cf507a816b34945fce144203df6521635f2	115040
+pic	st_yusuf_3	st_scene_shirt-1.webp	14d28ad4fbfa0ccf94ad971505e9e7ae37fdfac39a28aacea63915246adb766d	45124
+pic	st_yusuf_4	st_scene_well-1.webp	5ecf90c024b36066bfff54a1d8ecc4522c0b0d63ee6458a992a9edf5e2011af4	54600
+pic	st_yusuf_5	st_scene_prison-1.webp	16ffa2e4dc558dd916e7351aa8598285148ea56803a50da40a884c95ff7a000f	86168
+pic	st_yusuf_6	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_yusuf_7	st_sabaq_wheat-1.webp	3f337a03544623ac4b727a0f4fd892dbf6656451462e8d9750f684abf10f4066	138434
+pic	st_yusuf_8	st_scene_granary-1.webp	43ca49b8bdc2ab78e0fa524d9c79d42dc8b27539adda0465370e209b07279071	55492
+pic	st_yusuf_9	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_yusuf_10	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_yusuf_11	st_scene_shirt2-1.webp	0a5956fb952197dca0375e3aeda004688ddbebc58f61826569054071b970c77a	75384
+pic	st_yusuf_12	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_ayyub_1	st_sabaq_lamp-1.webp	6e62b5bf11c3f6843f259d8da7bf04b853fb3d2b9e2897ee9d818418f31879af	86422
+pic	st_ayyub_2	st_scene_spring-1.webp	68218241b423f4c104accc4194722a2c3ef2457e64027ba27b063f9e0cb31b90	142964
+pic	st_ayyub_3	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_ayyub_4	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_ayyub_5	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_shuaib_1	st_bagh_1-1.webp	dba3b57a9641eb063b39cc096aedff0f47cacc88daba12e8847048ddf82f1d2a	242368
+pic	st_shuaib_2	st_scene_scales-1.webp	6b07a9c6753217e7ca0b07837d0c940821ec7c26545ef1e56fea6b207c72ce1e	48810
+pic	st_shuaib_3	st_yunus_8-1.webp	c2cd2abdbbcb9f08e4070a1bc4507de8dfea982838f826fae4ae6518cab30414	162640
+pic	st_shuaib_4	st_scene_cloud-1.webp	43afeb9c7f572806efcac837d493ddefac76cfb30a77ee34a8d720ba5fe96eb6	33560
+pic	st_shuaib_5	st_sabaq_dusk-1.webp	31de92be5d96d0a170f0604c386b58141f9ef0cd8b81b4945c4986b2ff27a5ec	104632
+pic	st_musa_1	st_scene_nile-1.webp	93eb4838c9b29ad2a6001e761de48cfef73a187451f80e0f029c5b6408f2e150	81226
+pic	st_musa_2	st_scene_nile2-1.webp	c2a401c45bed9f2297fb540881fa0daa0e90ca21ced49a3c12e4dd71dd40929d	80966
+pic	st_musa_3	st_scene_well-1.webp	5ecf90c024b36066bfff54a1d8ecc4522c0b0d63ee6458a992a9edf5e2011af4	54600
+pic	st_musa_4	st_scene_turfire-1.webp	89cfe99a748d43d86c1a845bddf7146f4199eb9980c6380d54788fdfbf32fa65	31060
+pic	st_musa_5	st_scene_turtree-1.webp	5cae4470a36776f74a6968b2819051533842f891b9db84d74c3d016a7879aa68	46100
+pic	st_musa_6	st_scene_staff-1.webp	9f4a21d0f77d922f611c6c426254cbc62b6d6cd7d68429cd16d1c31e0c1f9b27	30110
+pic	st_musa_7	st_scene_staff2-1.webp	2e3694fa992b24f14d24733b39404661742e96b83a2fd8850ea6ad85237eb835	41546
+pic	st_musa_8	st_kahf_6-1.webp	42507ae4e5874c24406ecf72a2cfa0f6c31edd98e725f70ecc8f05c26638dcd2	118804
+pic	st_musa_9	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_musa_10	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_musa_11	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_musa_12	st_scene_sea-1.webp	0f1173a546397842f1bf6d86ebfa8eaf7215648368c05a71a8022f9366911123	57894
+pic	st_musa_13	st_scene_shore-1.webp	a5e48b12d182a6c8457127265dfc73fdc498deb0022223b07fcb38e7d6287510	38512
+pic	st_musa_14	st_scene_twelve-1.webp	cdbd89f6a40d1ff5a85e0239b11480368e5293788cd0316ad7a7a6dc6b8e1e36	76518
+pic	st_musa_15	st_scene_turfire-1.webp	89cfe99a748d43d86c1a845bddf7146f4199eb9980c6380d54788fdfbf32fa65	31060
+pic	st_harun_1	st_scene_turfire-1.webp	89cfe99a748d43d86c1a845bddf7146f4199eb9980c6380d54788fdfbf32fa65	31060
+pic	st_harun_2	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_harun_3	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_harun_4	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_harun_5	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_harun_6	st_scene_barren-1.webp	cfbdffef6d6daace374d9c97c8006e6cb126c0e416eef8bebcd982b3c26f547b	26100
+pic	st_harun_7	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_dawud_1	st_kahf_1-1.webp	c14e79e2118067f36953ac0f673b7cf55d5ed8b2a03d356d0a7fd104df1dd6f4	136470
+pic	st_dawud_2	st_scene_birds-1.webp	ce242dfaf6d3b981c0bb681215bf06be2b94fbe59532037c48db3a0e588b86ad	22682
+pic	st_dawud_3	st_scene_armor-1.webp	11cc776a557d86ab74827eddd9bb897a12eb1dad329a136132ffbe3e54b7d9e9	53264
+pic	st_dawud_4	st_scene_armor2-1.webp	e58ead49c03327e919b3e52eb08fce37992e81ff7c546e061da516bec2357bdf	110664
+pic	st_dawud_5	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_dawud_6	st_scene_scales-1.webp	6b07a9c6753217e7ca0b07837d0c940821ec7c26545ef1e56fea6b207c72ce1e	48810
+pic	st_sulaiman_1	st_scene_birds-1.webp	ce242dfaf6d3b981c0bb681215bf06be2b94fbe59532037c48db3a0e588b86ad	22682
+pic	st_sulaiman_2	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_sulaiman_3	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_sulaiman_4	st_scene_ants-1.webp	a2ec4cc5a361b47bff63b388c43033f64261726c49c064d144ab520d28afd1d6	122812
+pic	st_sulaiman_5	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_sulaiman_6	st_sabaq_nest-1.webp	7a39014a8bacba7e1044f8a06d759a42d90c774dbaca884b7e0ade6e58a89b0b	178686
+pic	st_sulaiman_7	st_scene_throne-1.webp	4797c65b50231f0d98a82f20ab54d35901e409ac40d6b42648e85a8ebba55bb3	44990
+pic	st_sulaiman_8	st_scene_letter-1.webp	1930c8279dfdef553947e8dd73a3629992881e3a78b2e4f7281e5f1b19d60f62	38738
+pic	st_sulaiman_9	st_scene_glass-1.webp	616ad7f566b33e05d5821c97aa8edb66e737ca55978649feca38b86da74fc6df	43022
+pic	st_sulaiman_10	st_scene_staff-1.webp	9f4a21d0f77d922f611c6c426254cbc62b6d6cd7d68429cd16d1c31e0c1f9b27	30110
+pic	st_ilyas_1	st_kahf_2-1.webp	18892a70b65fca51a9aba4f93cce5bcbbbc1f5e448d87a6cff6b03f3a38ed2c2	61170
+pic	st_ilyas_2	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_ilyas_3	st_scene_broken-1.webp	c796995267f9d4af3e03e4064abc5e4e2650ee612da75c561e8ff7f51d3a66e8	59398
+pic	st_ilyas_4	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_zakariya_1	st_scene_mihrab-1.webp	550875bfce21dc59cbc0d2cf88936d0fbb85909dd1853acf3851dc684909e122	31546
+pic	st_zakariya_2	st_sabaq_dates-1.webp	ec2b2875052a02085f25d85f0cba4a1abeb0ad51b68c5594c1754338f052a3f0	128300
+pic	st_zakariya_3	st_sabaq_lamp-1.webp	6e62b5bf11c3f6843f259d8da7bf04b853fb3d2b9e2897ee9d818418f31879af	86422
+pic	st_zakariya_4	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_zakariya_5	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_zakariya_6	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_yahya_1	st_sabaq_lamp-1.webp	6e62b5bf11c3f6843f259d8da7bf04b853fb3d2b9e2897ee9d818418f31879af	86422
+pic	st_yahya_2	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_yahya_3	st_sabaq_nest-1.webp	7a39014a8bacba7e1044f8a06d759a42d90c774dbaca884b7e0ade6e58a89b0b	178686
+pic	st_yahya_4	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_isa_1	st_scene_mihrab-1.webp	550875bfce21dc59cbc0d2cf88936d0fbb85909dd1853acf3851dc684909e122	31546
+pic	st_isa_2	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_isa_3	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_isa_4	st_scene_palm-1.webp	7015935089e42ab88c95c449e906676e68e4cd13a0ec6b191e9e0aeb8d4cf3b6	150846
+pic	st_isa_5	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_isa_6	st_scene_birds-1.webp	ce242dfaf6d3b981c0bb681215bf06be2b94fbe59532037c48db3a0e588b86ad	22682
+pic	st_isa_7	st_sabaq_dates-1.webp	ec2b2875052a02085f25d85f0cba4a1abeb0ad51b68c5594c1754338f052a3f0	128300
+pic	st_isa_8	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_isa_9	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_muhammad_1	st_feel_6-1.webp	f3b05063cac6f0fefeba7c6efc546b50818de760d67c746ccc87550b2da89add	80886
+pic	st_muhammad_2	st_scene_hira-1.webp	866baedcd40f3c97aa06b428b1dc8dc466daa5e746a1579c224ca3505767bb37	36132
+pic	st_muhammad_3	st_scene_barren2-1.webp	87534882343034746eb139847d44df7e0de76ea6d3fb93e575ab5580214667b0	20870
+pic	st_muhammad_4	st_scene_aqsa-1.webp	daf0c6046e40265071a4dbc63ff9d873e55f6d05f93b536f5679bf43b74f1290	53926
+pic	st_muhammad_5	st_kahf_4-1.webp	a64ea144f279520bfd974575cde2a968011e26c3e2b83b6bc9a3a047c30d0d10	62888
+pic	st_muhammad_6	st_feel_6-1.webp	f3b05063cac6f0fefeba7c6efc546b50818de760d67c746ccc87550b2da89add	80886
+pic	st_muhammad_7	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_muhammad_8	st_sabaq_rain-1.webp	881b4ff09868d56d855cb9002b64990cbae937ce25d8144723bded8d03049c24	136554
+pic	st_muhammad_9	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_luqman_1	st_sabaq_tree-1.webp	11f88f731a22d6f2a884d8e4698fe71fad4717ba7383a837df0efc2ac432abc6	182874
+pic	st_luqman_2	st_sabaq_stars-1.webp	1b0d4828801e1f71f878e7f232af5fae5ec21fc4e4dd317008077c6d33ac24e6	67640
+pic	st_luqman_3	st_sabaq_nest-1.webp	7a39014a8bacba7e1044f8a06d759a42d90c774dbaca884b7e0ade6e58a89b0b	178686
+pic	st_luqman_4	st_sabaq_sprout-1.webp	05413daa99675cce3f4b37eedf0994048d2c203f4ffd96fbccb8f6242249e214	114686
+pic	st_luqman_5	st_sabaq_peaks-1.webp	b6dd74a1c07939ecd2ddbffed814938aa3b6a34d7747f2b27e0b47364c85f1cd	52028
+pic	st_luqman_6	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_luqman_7	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_qarnain_1	st_sabaq_path-1.webp	e0cb9ab024adc843352bf0b8a78540d353fb96cd64b2b3e109a20347b5a3446e	199722
+pic	st_qarnain_2	st_sabaq_sea-1.webp	bb1209566343342f1d4bfc262f1ee03a8c43b0296773b80be058d3f6e42c052a	99300
+pic	st_qarnain_3	st_sabaq_dusk-1.webp	31de92be5d96d0a170f0604c386b58141f9ef0cd8b81b4945c4986b2ff27a5ec	104632
+pic	st_qarnain_4	st_scene_pass-1.webp	5b0270a6fe5a7ac48ea2777c5c05b96978ab3aaaec8ff76d7751d46c717ead22	26250
+pic	st_qarnain_5	st_scene_ironwall-1.webp	cc7d8b2939dca9834665de73a182b63779dd49f075a9bc7465fa77a272cba30b	27982
+pic	st_qarnain_6	st_scene_ironwall-1.webp	cc7d8b2939dca9834665de73a182b63779dd49f075a9bc7465fa77a272cba30b	27982
+pic	st_qarun_1	st_scene_treasure-1.webp	3586a9a66e74bbfa6ee22df316dece9a8af98e0b09033c69c45ee5f950c98117	107758
+pic	st_qarun_2	st_sabaq_wheat-1.webp	3f337a03544623ac4b727a0f4fd892dbf6656451462e8d9750f684abf10f4066	138434
+pic	st_qarun_3	st_scene_palace-1.webp	041207ce87ffcdfc92bb849dc462178ee6ca7c0971aed80916fa7f40cac8f79b	44524
+pic	st_qarun_4	st_sabaq_lamp-1.webp	6e62b5bf11c3f6843f259d8da7bf04b853fb3d2b9e2897ee9d818418f31879af	86422
+pic	st_qarun_5	st_scene_sink-1.webp	02b75fbbd54930e886b91a6baf67440db34ecdd32ca074d4ed0fe3881cb3dc17	69286
+pic	st_qarun_6	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_sabaq_mihrab	st_scene_mihrab-1.webp	550875bfce21dc59cbc0d2cf88936d0fbb85909dd1853acf3851dc684909e122	31546
+pic	st_sabaq_river	st_khandaq_5-1.webp	e132e8d49964deed3c8db45045a2956533404231d53de4f202c67fefbd2fcacb	249844
+pic	st_sabaq_scales	st_scene_scales-1.webp	6b07a9c6753217e7ca0b07837d0c940821ec7c26545ef1e56fea6b207c72ce1e	48810
+pic	st_sabaq_well	st_scene_well-1.webp	5ecf90c024b36066bfff54a1d8ecc4522c0b0d63ee6458a992a9edf5e2011af4	54600
+end
